@@ -1,0 +1,13 @@
+TRST6 · Actualización del informe
+
+Fuentes editoriales actuales en output/pdf, memorias rev01 de ingeniería y TP1. Son antecedentes. Falta la versión editable definitiva.
+
+Actualizar el nombre Traste T6 a TRST6, pantalla Adafruit 938 a Waveshare 2,42 I²C, TLV9064 a dos TLV9062 y dimensiones según la geometría final. No reemplazar cadenas sin revisar los párrafos y las fuentes.
+Describir dos AAA, dos PCB, STM32F401CCU6, TPA2005D1, seis teclas y entrada por micrófono o jack. Preservar las funciones aprobadas.
+Incorporar evidencia del diseño final cuando cierre la mecánica. Distinguir los STEP nominales, los PCB poblados y el ensamble con cables.
+Mantener la explicación de la necesidad, destinatarios y modo de uso en prosa. Explicar ventajas prácticas frente al teléfono sin prometer mayor precisión no demostrada.
+Presentar decisiones de interfaz, materiales, planos, componentes comerciales y su procedencia. Mostrar cada pieza desarrollada con plano e imagen. No inventar un historial de dibujos manuales.
+Incluir autoría real, despiece, ensamble, secuencia y fuentes verificables. El TP pide video y entrega RAR. Se prepara al finalizar y no condiciona el intercambio por GitHub.
+No agregar tiempos de autonomía, exactitud en cents, potencia sonora ni tolerancias como resultados medidos. Se requieren cálculo o validación identificados.
+No actualizar capturas de PCB hasta que Lorenzo termine placement y ruteo. La documentación eléctrica actual contiene 100 referencias en A y 6 en B. La eliminación de seis pull-ups fue propuesta, no implementada.
+SW1 y conectores siguen abiertos. Las memorias deben reflejar su solución aprobada, no dar por definitivas las cotas provisionales.

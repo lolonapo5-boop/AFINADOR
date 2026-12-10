@@ -1,0 +1,30 @@
+TRST6 · Estado para retomar · 10/12/2026
+
+OBJETIVO INMEDIATO
+Cerrar por scripts únicamente las interfaces mecánicas de ambas PCB, SW1, conectores y la huella STM32 U2. Lorenzo se ocupa del placement de pasivos, serigrafía y ruteo. No regenerar documentos ni mover pasivos para perseguir un DRC totalmente limpio antes de entregarlos.
+
+PRÓXIMAS CUATRO TAREAS DEL ASISTENTE
+1. U2. Comprobar la huella local UFQFPN48_7X7_TR contra STM32.pdf y el PcbDoc. La detección conservadora encuentra 0,1414 mm en esquinas frente a regla 0,1524. Determinar si hay que corregir geometría o establecer una excepción justificada del encapsulado. Nunca relajar globalmente para ocultarlo.
+2. SW1. Cerrar la distancia entre pivotes y frente del JS102011SAQN y comprobar ambas posiciones de S01/S02. Los centros propuestos dependen de una cota todavía inferida. Mantener pin 1 VBAT, 2 RUN, 3 OFF_R de R05.
+3. Conectores. Verificar J1, J3, J4 con sus contrapartes, cables, polaridad, salida y extracción. Revisar J2 SWD. J1 fue desplazado en CerrarPCB.pas, su encaje actual debe comprobarse directamente. No tomar PCB_audit.csv antiguo como posición actual.
+4. Ensamble. Exportar STEP de ambos PCB actuales y verificar contra gabinete R04. Mantener las posiciones de seis teclas, micrófono, jack y fijaciones. Publicar reservas por cara y alturas útiles. La altura bruta hasta el exterior del gabinete no es el espacio disponible.
+
+EVIDENCIA DISPONIBLE
+Los proyectos nativos llegaron en 40f2bf8. En b1240f0 se guardaron redes, correcciones y una iteración de placement. 872fb6a conserva la auditoría y el último DRC.
+Control directo de binarios compara 287 pines A y 11 B con R05. Existen 55 y 3 redes. A tiene nueve fijaciones NPTH libres y B dos. La corrección de duplicados de B está aplicada.
+Altium terminó Cierre.PrjScr. En A se generó DRC con 485 avisos Silk To Solder Mask y 15 Silk To Silk. Esto no equivale a validación del ensamble ni a cierre de los conflictos geométricos. B tiene además conexiones sin rutear y máscara de varistores.
+Ver 02_Altium/AUDITORIA_REPARTO.txt para los conflictos de pasivos que resolverá Lorenzo. No borrar esos hallazgos porque otro informe no los enumere.
+
+EJECUCIÓN
+Abrir la instancia existente de Altium antes de pensar en lanzar otra. Preferencia por scripts. No modificar PCB abiertos por fuera de Altium. Guardar y reabrir antes de comparar binarios.
+preruteo.py sin argumentos comprueba los PcbDoc actuales. --apply modifica archivos y no debe repetirse sin inspeccionar el script y el estado de ruteo.
+comparar.py compara reportes exportados, no los PcbDoc directamente. Los reportes del pull pueden estar desactualizados.
+CerrarPCB.pas contiene posiciones de una iteración con conflictos. No es un script final de preparación.
+La biblioteca debe seguir dentro del repositorio. AltiumLib externa es solo lectura.
+Al terminar, guardar, dejar evidencia y commit con contexto. Un commit local no publica por sí solo a GitHub.
+
+NO PENDIENTE DE REHACER
+Ambos PrjPcb, SchDoc y PcbDoc ya existen. No volver a crearlos desde cero.
+No generar bosquejos en papel ni ZIP portátil.
+No implementar Bluetooth ni cambiar audio a módulo MAX98357A. Su altura montada excede el espacio.
+No afirmar prestaciones medidas o funcionamiento físico. El proyecto es digital.

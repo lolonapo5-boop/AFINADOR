@@ -1,15 +1,23 @@
-TRST6   /   Abrir primero AUDITORIA.txt y marcar avances ahí.
-Carpeta principal en esta PC: C:\Repositorios\AFINADOR. La carpeta homónima de OneDrive estaba vacía salvo .git. No alternar entre esas dos raíces.
+TRST6 · Entrada del repositorio · 10/12/2026
+Lorenzo Napoli · 6.º B Electrónica · Pío IX
 
-02_Altium/A y B, 03_SolidWorks y 04_Informe son carpetas de trabajo. 05_Entrega se reserva para la versión final.
-output/TRST6_R04/Indice.html abre la mecánica vigente. Piezas contiene STEP individuales en posición cerrada.
-output/TRST6_R03/Electronica/Explorador.html abre la electrónica. Usar también los TSV, NET y esquemas. Referencias y Mecanica/Fuentes contienen fichas. DXF y planos R03 son antecedentes sujetos a la revisión 04.
-output/pdf contiene las memorias antiguas. No entregar como finales. El ZIP de Claude es la fuente original. Fuentes_aux conserva scripts de trabajo, algunos dependen de tmp y rutas locales. No son necesarios para abrir los resultados.
+QUÉ ABRIR
+Placa principal       02_Altium/A/TRST6_Main.PrjPcb
+Placa del jack       02_Altium/B/TRST6_Jack.PrjPcb
+Bibliotecas locales  02_Altium/Libreria_TRST6/TRST6.LibPkg
+Guía mecánica        02_Altium/Interfaces/Interfaces.html
+Piezas del gabinete  output/TRST6_R04/Indice.html
+Reparto de tareas    02_Altium/AUDITORIA_REPARTO.txt
+Próxima sesión       ESTADO_ACTUAL.txt
+Informe              04_Informe/ACTUALIZACION.txt
 
-Para trabajar entre equipos usar GitHub. Revisar git status al empezar. Con una rama ya vinculada y limpia, ejecutar git pull --ff-only. Antes de cambiar de equipo, confirmar y subir los cambios. Evitar editar el mismo archivo CAD en paralelo. Ejecutar python verificar.py para controlar la base R03/R04.
-AltiumLib es externa y de solo lectura. En la otra PC configurar DBLib y sus rutas locales. En esta PC está en C:\BIBLIOTECA\AltiumLib. No se incluye la biblioteca. Mantener las nuevas bibliotecas del proyecto dentro de 02_Altium. Usar referencias relativas y Pack and Go para SolidWorks.
+Ambos proyectos CAD existen y contienen un esquemático y una PCB sin rutear. El cierre mecánico sigue pendiente. Para continuar, usar los PcbDoc guardados. Los informes antiguos y los scripts de generación no deben sustituir cambios hechos después.
 
-Para ubicar las PCB abrir 02_Altium/Interfaces/Interfaces.html. Los DXF PERFIL y GUIA están separados.
-03 · Variante de llave y corredera en 02_Altium/A/SW1_R05/LEEME.txt. Revisar antes de capturar SW1. En R05 cambia la asignación de 1 y 3.
-04 · Bibliotecas portables en 02_Altium/Libreria_TRST6. Ver LEEME.txt e Indice.csv antes de compilar TRST6.LibPkg. Para estas fuentes ya no se requiere DBLib instalada.
-Continuación · abrir 02_Altium/B/CONTINUAR.txt para retomar el proyecto del jack en AD21.
+Las bibliotecas portables contienen símbolos y huellas locales con STEP embebidos. Para abrir estos proyectos no hace falta conectar gl_LIB.mdb. La DBLib externa se conserva de solo lectura y sirve como procedencia. No modificar sus archivos.
+
+Trabajo entre computadoras mediante GitHub. Antes de cambiar de equipo, guardar Altium y revisar git status. Confirmar y subir los cambios. En la otra PC actualizar una copia limpia con git pull --ff-only. Evitar edición paralela de binarios. No sobrescribir documentos abiertos desde scripts.
+La raíz de trabajo de esta PC es C:\Repositorios\AFINADOR. Los scripts de automatización aún contienen rutas absolutas y deben revisarse si cambia la raíz.
+
+output/TRST6_R03 conserva el esquema documentado y los planos de referencia. Para SW1 prevalece 02_Altium/A/SW1_R05. output/TRST6_R04 contiene el gabinete nominal, sin la placa poblada definitiva ni el mazo. Su S02 se sustituye por una sola variante R05 al cerrar el ensamble.
+output/pdf contiene memorias antiguas. No son la entrega final. El ZIP de Claude es fuente histórica. Fuentes_aux y tmp contienen scripts auxiliares, no son requisitos para abrir Altium. tmp no se versiona.
+AUDITORIA.txt conserva la lista original de 22 puntos. ESTADO_ACTUAL.txt y AUDITORIA_REPARTO.txt actualizan su alcance y evitan repetir trabajo ya realizado.
