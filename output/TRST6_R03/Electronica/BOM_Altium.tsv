@@ -1,0 +1,107 @@
+﻿PCB	Hoja	Ref	Valor o uso	Origen	Part Number o símbolo	Library Ref	Footprint Ref	MPN o especificación	SchLib relativa	PcbLib relativa	Modelos en archivo PcbLib	Nota
+A	A1	J1	BAT 2P	DBLib	MOLEX_53398_HEADER_2POS	CON2	53398-0271	0533980271	SchLibraries\Conectores y Borneras\CON2.Schlib	PcbLibraries\Conectores y Borneras\MOLEX_53398.PcbLib	6	PicoBlade 1,25. Dos AAA en serie.
+A	A1	F1	0,5 A	DBLib	PTC_500mA_16V_1210	FUSE	FUS1210	0ZCH0050FF2G	SchLibraries\Miscelaneos\Fuse.Schlib	PcbLibraries\Miscelaneos\FUS1210.PcbLib	1	PTC rearmable en el positivo.
+A	A1	Q1	Si2333CDS	DBLib	SI2333CDS_SOT23	MOSFET P	SOT23	SI2333CDS-T1-GE3	SchLibraries\Transistores y Fets\MOSFET P.Schlib	PcbLibraries\Transistores y Fets\SOT23.PcbLib	1	Numeración de AltiumLib. Ver equivalencia física.
+A	A1	SW1	JS102011SAQN	PROYECTO	SW_SPDT_JS	SW_SPDT_JS	JS102011SAQN_TR	JS102011SAQN	TRST6_Local.SchLib	TRST6_Local.PcbLib	—	Centro al pin EN. C&K, vista superior de montaje.
+A	A1	R1	1K	DBLib	RES0603_1K_1%	RES	0603	RMCF0603FT1K00	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	Evita corto en transición
+A	A1	R2	1M	DBLib	RES0603_1M_1%	RES	0603	RMCF0603FT1M00	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	EN definido durante conmutación
+A	A1	U1	TPS63031DSKR	PROYECTO	TPS63031	TPS63031	DSK0010A_TR	TPS63031DSKR	TRST6_Local.SchLib	TRST6_Local.PcbLib	—	3,3 V fijo. Pad térmico numerado 11.
+A	A1	L1	1,5 uH	DBLib	IND2520_1.5uH_2.1A	INDUCTOR	2520	1269AS-H-1R5M=P2	SchLibraries\Pasivos\Inductor.Schlib	PcbLibraries\Pasivos\2520.PcbLib	1	1269AS-H-1R5M=P2. Lazo mínimo.
+A	A1	C1	10 µF	DBLib	CAP0805_10uF_16V_X5R	CAP	0805	C2012X5R1C106K085AC	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0805.PcbLib	2	Junto a U1.5
+A	A1	C2	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	Junto a U1.8
+A	A1	C3	10 µF	DBLib	CAP0805_10uF_16V_X5R	CAP	0805	C2012X5R1C106K085AC	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0805.PcbLib	2	
+A	A1	C4	10 µF	DBLib	CAP0805_10uF_16V_X5R	CAP	0805	C2012X5R1C106K085AC	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0805.PcbLib	2	
+A	A1	R3	100K	DBLib	RES0603_100K_1%	RES	0603	RMCF0603FG100K	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A1	R4	100K	DBLib	RES0603_100K_1%	RES	0603	RMCF0603FG100K	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A1	C5	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A2	U2	STM32F401CCU6	PROYECTO	STM32F401CCU6	STM32F401CCU6	UFQFPN48_7X7_TR	STM32F401CCU6	TRST6_Local.SchLib	TRST6_Local.PcbLib	—	Pad inferior 49 a GND. Solo VCAP1.
+A	A2	C6	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	U2.24
+A	A2	C7	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	U2.36
+A	A2	C8	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	U2.48
+A	A2	C9	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	U2.1
+A	A2	C10	4,7 µF	DBLib	CAP0805_4.7uF_10V_X7R	CAP	0805	LMK212B7475KG-T	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0805.PcbLib	2	
+A	A2	C11	4,7 µF	DBLib	CAP0805_4.7uF_10V_X7R	CAP	0805	LMK212B7475KG-T	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0805.PcbLib	2	Cerámico, solo U2.22
+A	A2	R5	10R	DBLib	RES0603_10R_1%	RES	0603	RMCF0603FT10R0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A2	C12	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A2	C13	1 µF	DBLib	CAP0603_1uF_25V_X7R	CAP	0603	C1608X7R1E105K080AB	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A2	Y1	8 MHz	DBLib	XTAL_8M_NX8045GB	CRISTAL	NX8045GB	NX8045GB-8.000M-STD-CSF-4	SchLibraries\Cristales y Osciladores\CRISTAL.Schlib	PcbLibraries\Cristales y Osciladores\NX8045GB.PcbLib	1	CL 8 pF. NX8045GB.
+A	A2	C14	12 pF	DBLib	CAP0603_12pF_NP0	CAP	0603	12pF	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A2	C15	12 pF	DBLib	CAP0603_12pF_NP0	CAP	0603	12pF	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A2	R6	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A2	R7	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A2	R8	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A2	C16	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A2	J2	SWD 5P	DBLib	HEADER_5POS_2MM	CON5	SIP5_MM	M22-2510505	SchLibraries\Conectores y Borneras\CON5.Schlib	PcbLibraries\Conectores y Borneras\SIP5_MM.Pcblib	1	Solo orificios, pines de prueba removibles. No alimentar desde el programador.
+A	A3	U3	TLV9062IDR	COMBINAR	TLV9062	TLV9062	SOIC8	TLV9062IDR	SchLibraries\Circuitos Integrados\TLV9062.Schlib	PcbLibraries\Circuitos Integrados\SOIC8.PcbLib	1	A seguidor de referencia. B primera ganancia.
+A	A3	U4	TLV9062IDR	COMBINAR	TLV9062	TLV9062	SOIC8	TLV9062IDR	SchLibraries\Circuitos Integrados\TLV9062.Schlib	PcbLibraries\Circuitos Integrados\SOIC8.PcbLib	1	A segunda ganancia. B seguidor de instrumento.
+A	A3	C17	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	U3.8
+A	A3	C18	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	U4.8
+A	A3	C19	4,7 µF	DBLib	CAP0805_4.7uF_10V_X7R	CAP	0805	LMK212B7475KG-T	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0805.PcbLib	2	
+A	A3	R9	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	R10	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	C20	10 µF	DBLib	CAP0805_10uF_16V_X5R	CAP	0805	C2012X5R1C106K085AC	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0805.PcbLib	2	
+A	A3	MK1	CMC-9745-44P	PROYECTO	ELECTRET	ELECTRET	CMC9745_TR	CMC-9745-44P	TRST6_Local.SchLib	TRST6_Local.PcbLib	—	Terminal negativo unido a carcasa. Ver vista inferior.
+A	A3	R11	100R	DBLib	RES0603_100R_1%	RES	0603	RMCF0603FT100R	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	C21	10 µF	DBLib	CAP0805_10uF_16V_X5R	CAP	0805	C2012X5R1C106K085AC	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0805.PcbLib	2	
+A	A3	R12	2K2	DBLib	RES0603_2K2_1%	RES	0603	RC0603FR-072K2L	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	C22	220 nF	DBLib	CAP0603_220nF_50V_X7R	CAP	0603	CL10B224KB8VPNC	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	R13	47K	DBLib	RES0603_47K_1%	RES	0603	WR06X4702FTL	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	R14	1K	DBLib	RES0603_1K_1%	RES	0603	RMCF0603FT1K00	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	R15	20K	DBLib	RES0603_20K_1%	RES	0603	RMCF0603FT20K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	C23	1 nF	DBLib	CAP0603_1nF_X7R	CAP	0603	C1608X7R2A102K080AA	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	R16	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	R17	39K	DBLib	RES0603_39K_1%	RES	0603	RC0603FR-0739KL	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	R18	1K	DBLib	RES0603_1K_1%	RES	0603	RMCF0603FT1K00	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A3	C24	68 nF	DBLib	CAP0603_68nF_X7R	CAP	0603	68nF	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A4	J3	IN 3P	DBLib	MOLEX_53398_HEADER_3POS	CON3	53398-0371	0533980371	SchLibraries\Conectores y Borneras\CON3.Schlib	PcbLibraries\Conectores y Borneras\MOLEX_53398.PcbLib	6	W1 desde B. Pin 2 entre señal y detección.
+A	A4	R19	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A4	C25	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A4	R20	1M	DBLib	RES0603_1M_1%	RES	0603	RMCF0603FT1M00	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A4	D1	BAV199	DBLib	BAV199	BAV199	SOT23	BAV199E6327HTSA1	SchLibraries\Diodos\BAV199.SchLib	PcbLibraries\Diodos\SOT23.PcbLib	1	Numeración local SOT23. Unión central física 3.
+A	A4	R21	1K	DBLib	RES0603_1K_1%	RES	0603	RMCF0603FT1K00	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A4	C26	68 nF	DBLib	CAP0603_68nF_X7R	CAP	0603	68nF	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A4	R22	1K	DBLib	RES0603_1K_1%	RES	0603	RMCF0603FT1K00	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A4	R23	47K	DBLib	RES0603_47K_1%	RES	0603	WR06X4702FTL	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A4	C27	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A5	W1	OLED VCC	DBLib	PIN_1_CABLE_0.7mm	CON1	PIN_CABLE_0.7	OLED VCC	SchLibraries\Conectores y Borneras\CON1.Schlib	PcbLibraries\Conectores y Borneras\PIN_CABLE.Pcblib	0	Cable de fábrica, extremo H1/P1.1
+A	A5	W2	OLED GND	DBLib	PIN_1_CABLE_0.7mm	CON1	PIN_CABLE_0.7	OLED GND	SchLibraries\Conectores y Borneras\CON1.Schlib	PcbLibraries\Conectores y Borneras\PIN_CABLE.Pcblib	0	Cable de fábrica, extremo H1/P1.2
+A	A5	W3	OLED DIN	DBLib	PIN_1_CABLE_0.7mm	CON1	PIN_CABLE_0.7	OLED DIN	SchLibraries\Conectores y Borneras\CON1.Schlib	PcbLibraries\Conectores y Borneras\PIN_CABLE.Pcblib	0	Cable de fábrica, extremo H1/P1.3
+A	A5	W4	OLED CLK	DBLib	PIN_1_CABLE_0.7mm	CON1	PIN_CABLE_0.7	OLED CLK	SchLibraries\Conectores y Borneras\CON1.Schlib	PcbLibraries\Conectores y Borneras\PIN_CABLE.Pcblib	0	Cable de fábrica, extremo H1/P1.4
+A	A5	W5	OLED CS	DBLib	PIN_1_CABLE_0.7mm	CON1	PIN_CABLE_0.7	OLED CS	SchLibraries\Conectores y Borneras\CON1.Schlib	PcbLibraries\Conectores y Borneras\PIN_CABLE.Pcblib	0	Cable de fábrica, extremo H1/P1.5
+A	A5	W6	OLED DC	DBLib	PIN_1_CABLE_0.7mm	CON1	PIN_CABLE_0.7	OLED DC	SchLibraries\Conectores y Borneras\CON1.Schlib	PcbLibraries\Conectores y Borneras\PIN_CABLE.Pcblib	0	Cable de fábrica, extremo H1/P1.6
+A	A5	W7	OLED RST	DBLib	PIN_1_CABLE_0.7mm	CON1	PIN_CABLE_0.7	OLED RST	SchLibraries\Conectores y Borneras\CON1.Schlib	PcbLibraries\Conectores y Borneras\PIN_CABLE.Pcblib	0	Cable de fábrica, extremo H1/P1.7
+A	A5	C28	10 µF	DBLib	CAP0805_10uF_16V_X5R	CAP	0805	C2012X5R1C106K085AC	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0805.PcbLib	2	En W1 y W2
+A	A5	C29	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	Junto a W1
+A	A5	R24	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A5	SW2	MODO	DBLib	TACTILE_SWITCH	TACT SWITCH	TACT SWITCH	TL1105AF160Q	SchLibraries\Miscelaneos\TACT SWITCH.Schlib	PcbLibraries\Miscelaneos\TACT SWITCH.Pcblib	3	TL1105AF160Q. 1–2 comunes, 3–4 comunes.
+A	A5	R25	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A5	SW3	AJUSTE	DBLib	TACTILE_SWITCH	TACT SWITCH	TACT SWITCH	TL1105AF160Q	SchLibraries\Miscelaneos\TACT SWITCH.Schlib	PcbLibraries\Miscelaneos\TACT SWITCH.Pcblib	3	TL1105AF160Q. 1–2 comunes, 3–4 comunes.
+A	A5	R26	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A5	SW4	MENOS	DBLib	TACTILE_SWITCH	TACT SWITCH	TACT SWITCH	TL1105AF160Q	SchLibraries\Miscelaneos\TACT SWITCH.Schlib	PcbLibraries\Miscelaneos\TACT SWITCH.Pcblib	3	TL1105AF160Q. 1–2 comunes, 3–4 comunes.
+A	A5	R27	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A5	SW5	MAS	DBLib	TACTILE_SWITCH	TACT SWITCH	TACT SWITCH	TL1105AF160Q	SchLibraries\Miscelaneos\TACT SWITCH.Schlib	PcbLibraries\Miscelaneos\TACT SWITCH.Pcblib	3	TL1105AF160Q. 1–2 comunes, 3–4 comunes.
+A	A5	R28	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A5	SW6	TAP	DBLib	TACTILE_SWITCH	TACT SWITCH	TACT SWITCH	TL1105AF160Q	SchLibraries\Miscelaneos\TACT SWITCH.Schlib	PcbLibraries\Miscelaneos\TACT SWITCH.Pcblib	3	TL1105AF160Q. 1–2 comunes, 3–4 comunes.
+A	A5	R29	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A5	SW7	INICIO	DBLib	TACTILE_SWITCH	TACT SWITCH	TACT SWITCH	TL1105AF160Q	SchLibraries\Miscelaneos\TACT SWITCH.Schlib	PcbLibraries\Miscelaneos\TACT SWITCH.Pcblib	3	TL1105AF160Q. 1–2 comunes, 3–4 comunes.
+A	A5	R30	10K	DBLib	RES0603_10K_1%	RES	0603	RMCF0603FT10K0	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A6	R31	2K2	DBLib	RES0603_2K2_1%	RES	0603	RC0603FR-072K2L	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A6	C30	10 nF	DBLib	CAP0603_10nF_X7R	CAP	0603	GCM188R72A103KA37D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A6	R32	2K2	DBLib	RES0603_2K2_1%	RES	0603	RC0603FR-072K2L	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A6	C31	10 nF	DBLib	CAP0603_10nF_X7R	CAP	0603	GCM188R72A103KA37D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A6	C32	3,3 nF	DBLib	CAP0603_3300pF_C0G	CAP	0603	3n3F	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A6	R33	150K	DBLib	RES0603_150K_1%	RES	0603	RMCF0603FT150K	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A6	C33	3,3 nF	DBLib	CAP0603_3300pF_C0G	CAP	0603	3n3F	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A6	R34	150K	DBLib	RES0603_150K_1%	RES	0603	RMCF0603FT150K	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A6	R35	100K	DBLib	RES0603_100K_1%	RES	0603	RMCF0603FG100K	SchLibraries\Pasivos\Res.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	
+A	A6	U5	TPA2005D1DGNR	PROYECTO	TPA2005D1	TPA2005D1	DGN0008G_TR	TPA2005D1DGNR	TRST6_Local.SchLib	TRST6_Local.PcbLib	—	Pad inferior 9 a GND. Salida en puente.
+A	A6	C34	100 nF	DBLib	CAP0603_100nF_X7R	CAP	0603	GCM188R71H104KA57D	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	U5.6
+A	A6	C35	1 µF	DBLib	CAP0603_1uF_25V_X7R	CAP	0603	C1608X7R1E105K080AB	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0603.PcbLib	1	U5.6
+A	A6	C36	10 µF	DBLib	CAP0805_10uF_16V_X5R	CAP	0805	C2012X5R1C106K085AC	SchLibraries\Pasivos\Cap.SchLib	PcbLibraries\Pasivos\0805.PcbLib	2	Reserva local
+A	A6	J4	SPK 2P	DBLib	JST_PH_S2B-PH-K-S	CON2	S2B-PH-K-S	S2B-PH-K-S(LF)(SN)	SchLibraries\Conectores y Borneras\CON2.Schlib	PcbLibraries\Conectores y Borneras\JST_PH_CONNECTOR.PcbLib	1	JST PH 2 mm. Solo parlante CMS-2207-18SP.
+B	B1	J101	NMJ4HFD2	PROYECTO	NMJ4HFD2	NMJ4HFD2	NMJ4HFD2_TR	NMJ4HFD2	TRST6_Local.SchLib	TRST6_Local.PcbLib	—	Normal de manga para detectar plug. T y TN no se unen externamente.
+B	B1	RV101	V5.5MLA0402NR	DBLib	VAR0402_5V5	Varistor	0402	V5.5MLA0402NR	SchLibraries\Pasivos\Varistor.Schlib	PcbLibraries\Pasivos\0402.PcbLib	1	MLV bidireccional junto a T.
+B	B1	RV102	V5.5MLA0402NR	DBLib	VAR0402_5V5	Varistor	0402	V5.5MLA0402NR	SchLibraries\Pasivos\Varistor.Schlib	PcbLibraries\Pasivos\0402.PcbLib	1	MLV junto a SN.
+B	B1	W101	A J3.1	DBLib	PIN_1_CABLE_0.7mm	CON1	PIN_CABLE_0.7	A J3.1	SchLibraries\Conectores y Borneras\CON1.Schlib	PcbLibraries\Conectores y Borneras\PIN_CABLE.Pcblib	0	Punta del plug
+B	B1	W102	A J3.2	DBLib	PIN_1_CABLE_0.7mm	CON1	PIN_CABLE_0.7	A J3.2	SchLibraries\Conectores y Borneras\CON1.Schlib	PcbLibraries\Conectores y Borneras\PIN_CABLE.Pcblib	0	Manga
+B	B1	W103	A J3.3	DBLib	PIN_1_CABLE_0.7mm	CON1	PIN_CABLE_0.7	A J3.3	SchLibraries\Conectores y Borneras\CON1.Schlib	PcbLibraries\Conectores y Borneras\PIN_CABLE.Pcblib	0	Normal de manga

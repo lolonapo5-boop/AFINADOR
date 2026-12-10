@@ -1,0 +1,8 @@
+/tmp/
+/output/*.zip
+__pycache__/
+**/History/
+**/Project Logs for */
+~$*
+*.SchDocPreview
+*.PcbDocPreview

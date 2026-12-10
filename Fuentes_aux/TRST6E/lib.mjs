@@ -1,0 +1,1 @@
+import MDBReader from 'mdb-reader';import fs from 'node:fs';const db=new MDBReader(fs.readFileSync('catalog.mdb'));let catalog={};for(let t of db.getTableNames()){let a=db.getTable(t).getData();catalog[t]=a; console.log(t,a.length)}fs.writeFileSync('lib.json',JSON.stringify(catalog,null,1));console.log(catalog['CIRCUITOS INTEGRADOS - SMD']?.[0])

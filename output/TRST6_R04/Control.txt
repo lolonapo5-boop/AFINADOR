@@ -1,0 +1,58 @@
+TRST6 R04   |   Coordenadas en mm y volúmenes en mm³
+COMMON = volumen compartido entre las dos referencias. TOTAL = piezas y pares con cruce.
+CERRADO
+COMMON F01_frente T01_cierre_1 10.556
+COMMON F01_frente T01_cierre_2 10.556
+COMMON F01_frente T01_cierre_3 10.556
+COMMON F01_frente T01_cierre_4 10.556
+COMMON F01_frente T01_cierre_5 10.556
+COMMON F01_frente T01_cierre_6 10.556
+COMMON F01_frente T02_placaA_1 7.238
+COMMON F01_frente T02_placaA_2 7.238
+COMMON F01_frente T02_placaA_3 7.238
+COMMON F01_frente T02_placaA_4 7.238
+COMMON F01_frente T02_placaA_5 7.238
+COMMON R01_base T04_placaB_1 3.845
+COMMON R01_base T04_placaB_2 3.845
+COMMON R01_base T05_tapa_1 5.089
+COMMON R01_base T05_tapa_2 5.089
+COMMON R03_soporte T06_eje_izq 5.316
+COMMON R03_soporte T06_eje_der 5.316
+COMMON D01_OLED_2_42 T03_oled_1 0.649
+COMMON D01_OLED_2_42 T03_oled_2 0.649
+COMMON D01_OLED_2_42 T03_oled_3 0.648
+COMMON D01_OLED_2_42 T03_oled_4 0.648
+TOTAL 73 21
+
+RELECTURA STEP Y CONTROL ABIERTO
+MOV indica la pieza desplazada. ANGLE indica ángulo, límites XYZ mínimos y máximos del soporte y cruce con la base en mm³.
+TRST6_R04_cerrado 73 [ -6.85  -1.5   -1.35 138.    90.    34.  ]
+read 73 73
+MOV R03_soporte [ 31.3     12.928   27.     106.7     40.3661  80.3327]
+TRST6_R04_abierto65 73 [ -6.85    -1.5     -1.35   138.      90.      80.3327]
+COMMON F01_frente T01_cierre_1 10.556
+COMMON F01_frente T01_cierre_2 10.556
+COMMON F01_frente T01_cierre_3 10.556
+COMMON F01_frente T01_cierre_4 10.556
+COMMON F01_frente T01_cierre_5 10.556
+COMMON F01_frente T01_cierre_6 10.556
+COMMON F01_frente T02_placaA_1 7.238
+COMMON F01_frente T02_placaA_2 7.238
+COMMON F01_frente T02_placaA_3 7.238
+COMMON F01_frente T02_placaA_4 7.238
+COMMON F01_frente T02_placaA_5 7.238
+COMMON R01_base T04_placaB_1 3.845
+COMMON R01_base T04_placaB_2 3.845
+COMMON R01_base T05_tapa_1 5.089
+COMMON R01_base T05_tapa_2 5.089
+COMMON R03_soporte T06_eje_izq 5.316
+COMMON R03_soporte T06_eje_der 5.316
+COMMON D01_OLED_2_42 T03_oled_1 0.649
+COMMON D01_OLED_2_42 T03_oled_2 0.649
+COMMON D01_OLED_2_42 T03_oled_3 0.648
+COMMON D01_OLED_2_42 T03_oled_4 0.648
+TOTAL 73 21
+ANGLE 0 [ 31.3     11.6539  29.     106.7     70.5     33.    ] 0.0
+ANGLE 65 [ 31.3     12.928   27.     106.7     40.3661  80.3327] 0.0
+ANGLE 66 [ 31.3     12.9984  26.9295 106.7     39.5707  80.6882] 1.693115609557881
+FIN

@@ -1,0 +1,5 @@
+cerrado 73 nombres individuales presentes
+abierto65 73 nombres individuales presentes
+A 100 referencias 287 pines 270 conectados 55 redes Counter({'DBLib': 93, 'PROYECTO': 5, 'COMBINAR': 2})
+B 6 referencias 11 pines 10 conectados 3 redes Counter({'DBLib': 5, 'PROYECTO': 1})
+Coincidencia documental. No reemplaza ERC, DRC ni la prueba de montaje.

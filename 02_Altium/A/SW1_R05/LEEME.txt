@@ -1,0 +1,27 @@
+TRST6  /  03   ·   SW1 en placa A   ·   propuesta R05
+C&K JS102011SAQN. Ver output/TRST6_R03/Mecanica/Fuentes/JS.pdf, lámina I–54, dibujo superior. No usar la versión pasante inferior.
+
+VISTA TOP · mm · actuador hacia +v
+Rotar el dibujo superior de la ficha 180°. El footprint TR de Huellas_proyecto.tsv ya incorpora ese giro. Colocarlo a 0° con el pin 1 a la derecha. Origen entre pivotes. Cuerpo R04 centrado en u 102 / v 64,75. El centro del cuerpo NO es el origen del footprint.
+Para el modelo digital se propone ubicar la línea de pivotes 1,25 detrás del frente del cuerpo (Y 3,50). Este desplazamiento es una hipótesis de integración, no una cota explícita de la ficha. Verificar con CAD del fabricante antes de liberar la placa. Si cambia, mover juntos los cinco centros en v conservando sus distancias. No perforar dos veces.
+
+Elemento        u AD      v AD     X gabinete   Y gabinete      Geometría
+Origen          102       65,25       112          4,75         sin pad
+NPTH izq         98,6     65,25       108,6        4,75         Ø0,90 sin cobre
+NPTH der        105,4     65,25       115,4        4,75         Ø0,90 sin cobre
+1 VBAT          104,5     62,50       114,5        7,50         SMD 1,20 × 2,50
+2 RUN           102       62,50       112          7,50         SMD 1,20 × 2,50
+3 OFF_R          99,5     62,50       109,5        7,50         SMD 1,20 × 2,50
+Paso 2,50. Pivotes separados 6,80. Orificios a 1,30 libres del borde superior. Top Z 14. Sin espejo. Los taladros pertenecen a SW1, no están en A01 R04.
+
+MANIOBRA
+El grabado de R01 dice OFF a la izquierda y ON a la derecha mirando el frente. La ficha muestra b con 1–2 cerrados. Tras girar el dibujo, b queda a la derecha.
+Izquierda X111 · a · 2–3 · RUN a OFF_R mediante contacto, R1 a masa.
+Derecha X113 · b · 1–2 · RUN a VBAT. En OFF la batería sigue presente en la entrada del regulador.
+En esta variante se intercambian las redes 1 y 3 respecto de R03. Usar el PCB_A.NET, Pines.tsv y Redes.tsv de esta carpeta juntos. Los PDF y el explorador R03 son históricos para SW1. Sin cambio en B. Coincidencia entre los 287 pines de A y ambas representaciones de sus 55 redes comprobada. Confirmar continuidad por posición antes de aprobar la variante.
+
+CORREDERA
+Usar una sola instancia S02. Los dos STEP son posiciones alternativas de la misma pieza en coordenadas globales. Sustituir S02 R04. Mover solo la lengüeta de S01 con la corredera, nunca el cuerpo soldado. S01 R04 es rígida y representa OFF. El ensamble R04 no se modificó.
+Ventana X107–117, Z8,50–15,50. Corredera exterior 6,60 × 5,60. Carrera nominal 2. Ranura interior 1,80 frente a lengüeta 1,50 ±0,05. Juego lateral por lado 0,125–0,175. Para la carrera con juego extremo, centros X110,825 a 113,175. Ventana libre lateral mínima 0,525.
+Alojamiento de pestaña X104,40–119,60. Pestaña anterior 12,80, margen mínimo 0,025. Variante 12,10, margen 0,375. Se mantiene la retención vertical y el relieve. Ver Control.txt para los siete controles estáticos con R01. La punta modelada empieza en Y1,50 y el fondo de la ranura en Y1,35. Margen nominal 0,15. El capuchón llega a Y2,95 frente al borde de placa Y3,00. Solo quedan 0,05 en proyección Y. Revisar tolerancias y posición Z con el CAD definitivo.
+Pendiente de cierre dimensional la distancia del frente a los pivotes y la geometría real del actuador. No usar el dibujo a escala como garantía. Esta variante es para integración digital.
