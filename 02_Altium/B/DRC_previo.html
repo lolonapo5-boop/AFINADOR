@@ -1,0 +1,438 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+        h1, h2, h3, h4, h5, h6 {
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+            padding: 0.3em;
+        }
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+        body {
+			font-family : segoe ui;
+        }
+
+        td, th {
+            padding: 0.5em;
+			text-align : left;
+			width: 10em;
+        }
+        th {
+			background-color : #EEEEEE;
+
+        }
+        th.column1, td.column1 {
+            text-align: left;
+            width : auto;
+        }
+        table {
+            width : 100%;
+			font-size: 0.9em;
+        }
+        
+        .DRC_summary_header {                           
+            padding-bottom : 0.1em;
+            border : 0px solid black;                           
+            width: 100%;
+			align: left;
+        }
+
+        .DRC_summary_header_col1, 
+        .DRC_summary_header_col2, 
+        .DRC_summary_header_col3  {
+            color : black;
+            font-size:100%;
+                        padding : 0em;
+            padding-top : 0.2em;
+            padding-bottom 0.2em;
+            border : 0px solid black;
+            vertical-align: top;
+			text-align: left;
+        }
+        
+        .DRC_summary_header_col1 {                              
+			font-weight: bold;
+			width: 8em;
+        }
+
+        .DRC_summary_header_col2 {       
+			width: 0.1em;
+		
+        }
+
+        .DRC_summary_header_col3 {       
+			width : auto;
+        }
+
+        .header_holder  {
+        Width = 100%;
+        border = 0px solid green;
+        padding = 0;
+        }
+        
+        
+        .front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+                {
+            left:0;
+            top:0;
+			padding: 0em;
+            padding-top : 0.1em;            
+            border : 0px solid black;
+            width : 100%;
+            vertical-align: top;
+            text-align: left;
+        }
+
+        .front_matter_column1 {
+            width : 8em;   
+			font-weight: bold;
+        }
+        
+        .front_matter_column2 {
+            width: 0.1em;
+        }
+
+        .front_matter_column3 {
+            width         : auto;  
+        }
+        
+        .total_column1, .total_column {
+            font-weight : bold;
+        }
+        .total_column1 {
+			text-align : left;
+        }
+        .warning, .error {
+            color : red;
+            font-weight : bold;
+        }
+        tr.onmouseout_odd {
+			background-color : #white;
+        }
+        tr.onmouseout_even { 
+			background-color : #FAFAFA;
+        }
+        tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+        } 
+        a:link, a:visited, .q a:link,.q a:active,.q {
+            color: #21489e; 
+        }
+        a:link.callback, a:visited.callback { 
+            color: #21489e; 
+        }
+        p.contents_level1 {
+            font-weight : bold;
+            font-size : 110%;
+            margin : 0.5em;
+        }
+        p.contents_level2 {
+            position : relative;
+            left : 20px;
+            margin : 0.5em;
+        }
+    </style><script type="text/javascript">
+        function coordToMils(coord) {
+            var number = coord / 10000;
+            
+            if (number != number.toFixed(3))
+                number = number.toFixed(3);
+
+            return number + 'mil'
+        }
+
+        function coordToMM(coord) {
+            var number = 0.0254 * coord / 10000;
+            
+            if (number != number.toFixed(4))
+                number = number.toFixed(4);
+            
+            return number + 'mm'
+        }
+    
+        function convertCoord(coordNode, units) {
+            for (var i = 0; i < coordNode.childNodes.length; i++) {
+                coordNode.removeChild(coordNode.childNodes[i]);
+            }
+
+            var coord = coordNode.getAttribute('value');
+            if (coord != null) {
+                if (units == 'mm') {
+                    textNode = document.createTextNode(coordToMM(coord));
+                    coordNode.appendChild(textNode);
+                } else if (units == 'mil') {
+                    textNode = document.createTextNode(coordToMils(coord));     
+                    coordNode.appendChild(textNode);    
+                }
+            }
+        }
+    
+        function convertUnits(unitNode, units) {
+            for (var i = 0; i < unitNode.childNodes.length; i++) {
+                unitNode.removeChild(unitNode.childNodes[i]);       
+            }
+        
+            textNode = document.createTextNode(units); 
+            unitNode.appendChild(textNode);
+        }
+    
+        function changeUnits(radio_input, units) {
+            if (radio_input.checked) {
+            
+                var elements = document.getElementsByName('coordinate');
+                if (elements) {
+                    for (var i = 0; i < elements.length; i++) {
+                        convertCoord(elements[i], units);
+                    }
+                }
+    
+                var elements = document.getElementsByName('units');
+                if (elements) {
+                    for (var i = 0; i < elements.length; i++) {
+                        convertUnits(elements[i], units);
+                    }
+                }
+            }
+        }
+    </script></head>
+<body onload=""><img ALT="Altium" src="
+			file://C:\Users\Public\Documents\Altium\AD21\Templates\AD_logo.png
+        "><h1>Design Rule Verification Report</h1>
+<table class="header_holder">
+<td class="column1">
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">10/12/2026</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">16:21:53</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:02</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc" class="file"><acronym title="C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc">C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc</acronym></a></td>
+</tr>
+</table>
+</td>
+<td class="column2">
+<table class="DRC_summary_header">
+<tr>
+<td class="DRC_summary_header_col1">Warnings:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3">0</td></tr>
+<tr>
+<td class="DRC_summary_header_col1">Rule Violations:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3" style="color : red">36</td></tr>
+</table>
+</td>
+</table><a name="IDIJDY0EN0QYRVPOXHGNNCWFRTMHE0YZ1DECC4XDKZSJZN13ILIGTK"><h2>Summary</h2></a><table>
+<tr>
+<th class="column1">Warnings</th>
+<th class="column2">Count</th>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">0</td>
+</tr>
+</table><br><table>
+<tr>
+<th class="column1">Rule Violations</th>
+<th class="column2">Count</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDGMM2JVT2BJH3EMHIQI22SUSE5BH3GPTF2VXGS2O1PPK4ULYYJ0EO">Clearance Constraint (Gap=6mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID5WBK3K1GU155FEDJAXA4BVFY3GU1OWSMS1JCGAFDLGB0S4Z0WR4E">Short-Circuit Constraint (Allowed=No) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDKPJTEA0PEAR2CSNKRZPM5N1GMMKF4F3WFC5G2YGVV1QUPZMVJVJE">Un-Routed Net Constraint ( (All) )</a></td>
+<td class="column2">7</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDTCKNG0WIW1O0PDZAK5YDMFODRPJMPS24CXDM1ROQZK3NN40JILMK">Modified Polygon (Allow modified: No), (Allow shelved: No)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDLE13SEGO4ZFZG2GO4ZHFJNNPNNTKF04XWSXQW5F5VGS5UHOF1BCH">Width Constraint (Min=6mil) (Max=40mil) (Preferred=10mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDAEQBXV4WVROOMULMUJGWOHWE3PVQDI5SMG14IHUUQHBLYDBWGXG">Hole Size Constraint (Min=1mil) (Max=118.11mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDR4M2IH0R2P5ELPFBBP3FEAZKJESTFOXUP4ZFLTKB3V23MD155WZM">Hole To Hole Clearance (Gap=10mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDJGDRQE2B210OC4KWNC1PTHTDSBVISFIRYEZUCXLKU4RONZ1BDZFG">Minimum Solder Mask Sliver (Gap=10mil) (All),(All)</a></td>
+<td class="column2">2</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDQKO0Q30CYY5NPO5LC4LJRMYVTBBJNUYQV2YCIPFWZ1UYCNANBFDO">Silk To Solder Mask (Clearance=10mil) (IsPad),(All)</a></td>
+<td class="column2">23</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID4GG4T34DFOPFCG4Q1NFZZIHADFEIJDU0IX3320WKDR2MUPVNRGF">Silk to Silk (Clearance=10mil) (All),(All)</a></td>
+<td class="column2">4</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID012F10PIH14MM3IC1WERSC0BYSK0IQAJWPBICOE1TITFNBTATHN">Net Antennae (Tolerance=0mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDQ1MTAEFCWQFRNC13ZO5XSLTDYCE1JN1Q2VMQEODYOCRLMXIUM5FG">Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">36</td>
+</tr>
+</table><br><a name="IDKPJTEA0PEAR2CSNKRZPM5N1GMMKF4F3WFC5G2YGVV1QUPZMVJVJE"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Un-Routed Net Constraint ( (All) )</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2584.583mil|Location2.X=2694.945mil|Location1.Y=2131.827mil|Location2.Y=2294.748mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2584.583mil|Location2.X=2694.945mil|Location1.Y=2131.827mil|Location2.Y=2294.748mil|Absolute=True">Un-Routed Net Constraint: Net B_TIP Between Pad J101-1(671.26mil,271.063mil) on Multi-Layer And Pad RV101-1(690.945mil,177.165mil) on Bottom Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2584.583mil|Location2.X=2903.016mil|Location1.Y=2184.386mil|Location2.Y=2312.465mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2584.583mil|Location2.X=2903.016mil|Location1.Y=2184.386mil|Location2.Y=2312.465mil|Absolute=True">Un-Routed Net Constraint: Net B_TIP Between Pad J101-1(671.26mil,271.063mil) on Multi-Layer And Pad W101-1(905.512mil,314.961mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2084.583mil|Location2.X=2635.89mil|Location1.Y=2131.827mil|Location2.Y=2294.748mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2084.583mil|Location2.X=2635.89mil|Location1.Y=2131.827mil|Location2.Y=2294.748mil|Absolute=True">Un-Routed Net Constraint: Net GND Between Pad J101-3(171.26mil,271.063mil) on Multi-Layer And Pad RV101-2(651.575mil,177.165mil) on Bottom Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2084.583mil|Location2.X=2194.945mil|Location1.Y=2184.386mil|Location2.Y=2809.118mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2084.583mil|Location2.X=2194.945mil|Location1.Y=2184.386mil|Location2.Y=2809.118mil|Absolute=True">Un-Routed Net Constraint: Net GND Between Pad RV102-2(151.575mil,826.772mil) on Bottom Layer And Pad J101-3(171.26mil,271.063mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2084.583mil|Location2.X=2194.945mil|Location1.Y=2781.433mil|Location2.Y=2933.724mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2084.583mil|Location2.X=2194.945mil|Location1.Y=2781.433mil|Location2.Y=2933.724mil|Absolute=True">Un-Routed Net Constraint: Net B_DET Between Pad J101-4(171.26mil,910.039mil) on Multi-Layer And Pad RV102-1(190.945mil,826.772mil) on Bottom Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2604.268mil|Location2.X=2903.016mil|Location1.Y=2131.827mil|Location2.Y=2469.945mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2604.268mil|Location2.X=2903.016mil|Location1.Y=2131.827mil|Location2.Y=2469.945mil|Absolute=True">Un-Routed Net Constraint: Net GND Between Pad RV101-2(651.575mil,177.165mil) on Bottom Layer And Pad W102-1(905.512mil,472.441mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2143.638mil|Location2.X=2903.016mil|Location1.Y=2569.425mil|Location2.Y=2809.118mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2143.638mil|Location2.X=2903.016mil|Location1.Y=2569.425mil|Location2.Y=2809.118mil|Absolute=True">Un-Routed Net Constraint: Net B_DET Between Pad RV102-1(190.945mil,826.772mil) on Bottom Layer And Pad W103-1(905.512mil,629.921mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br><a name="IDJGDRQE2B210OC4KWNC1PTHTDSBVISFIRYEZUCXLKU4RONZ1BDZFG"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Minimum Solder Mask Sliver (Gap=10mil) (All),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2634.139mil|Location2.X=2645.389mil|Location1.Y=2126.202mil|Location2.Y=2137.452mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2634.139mil|Location2.X=2645.389mil|Location1.Y=2126.202mil|Location2.Y=2137.452mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (7.748mil &lt; 10mil) Between Pad RV101-1(690.945mil,177.165mil) on Bottom Layer And Pad RV101-2(651.575mil,177.165mil) on Bottom Layer [Bottom Solder] Mask Sliver [7.748mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2134.139mil|Location2.X=2145.389mil|Location1.Y=2775.808mil|Location2.Y=2787.058mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2134.139mil|Location2.X=2145.389mil|Location1.Y=2775.808mil|Location2.Y=2787.058mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (7.748mil &lt; 10mil) Between Pad RV102-1(190.945mil,826.772mil) on Bottom Layer And Pad RV102-2(151.575mil,826.772mil) on Bottom Layer [Bottom Solder] Mask Sliver [7.748mil]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br><a name="IDQKO0Q30CYY5NPO5LC4LJRMYVTBBJNUYQV2YCIPFWZ1UYCNANBFDO"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Silk To Solder Mask (Clearance=10mil) (IsPad),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2635.93mil|Location2.X=2643.597mil|Location1.Y=2184.529mil|Location2.Y=2192.196mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2635.93mil|Location2.X=2643.597mil|Location1.Y=2184.529mil|Location2.Y=2192.196mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 10mil) Between Pad J101-1(671.26mil,271.063mil) on Multi-Layer And Text "RV101" (671.26mil,177.165mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2672.585mil|Location2.X=2683.835mil|Location1.Y=2272.274mil|Location2.Y=2283.524mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2672.585mil|Location2.X=2683.835mil|Location1.Y=2272.274mil|Location2.Y=2283.524mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (6.174mil &lt; 10mil) Between Pad J101-1(671.26mil,271.063mil) on Multi-Layer And Text "W101" (905.512mil,314.961mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [6.174mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2135.93mil|Location2.X=2143.597mil|Location1.Y=2823.506mil|Location2.Y=2831.172mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2135.93mil|Location2.X=2143.597mil|Location1.Y=2823.506mil|Location2.Y=2831.172mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 10mil) Between Pad J101-4(171.26mil,910.039mil) on Multi-Layer And Text "RV102" (171.26mil,826.772mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2134.139mil|Location2.X=2145.389mil|Location1.Y=2816.775mil|Location2.Y=2828.025mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2134.139mil|Location2.X=2145.389mil|Location1.Y=2816.775mil|Location2.Y=2828.025mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.878mil &lt; 10mil) Between Pad J101-4(171.26mil,910.039mil) on Multi-Layer And Track (131.89mil,846.457mil)(210.63mil,846.457mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [9.878mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2640.576mil|Location2.X=2651.826mil|Location1.Y=2149.887mil|Location2.Y=2161.137mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2640.576mil|Location2.X=2651.826mil|Location1.Y=2149.887mil|Location2.Y=2161.137mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (2.874mil &lt; 10mil) Between Pad RV101-1(690.945mil,177.165mil) on Bottom Layer And Text "RV101" (671.26mil,177.165mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [2.874mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2665.635mil|Location2.X=2676.885mil|Location1.Y=2126.53mil|Location2.Y=2137.78mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2665.635mil|Location2.X=2676.885mil|Location1.Y=2126.53mil|Location2.Y=2137.78mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad RV101-1(690.945mil,177.165mil) on Bottom Layer And Track (631.89mil,157.48mil)(710.63mil,157.48mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.013mil|Location2.X=2653.263mil|Location1.Y=2153.558mil|Location2.Y=2164.808mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.013mil|Location2.X=2653.263mil|Location1.Y=2153.558mil|Location2.Y=2164.808mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad RV101-1(690.945mil,177.165mil) on Bottom Layer And Track (631.89mil,196.85mil)(710.63mil,196.85mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2668.322mil|Location2.X=2679.572mil|Location1.Y=2130.202mil|Location2.Y=2141.452mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2668.322mil|Location2.X=2679.572mil|Location1.Y=2130.202mil|Location2.Y=2141.452mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (5.374mil &lt; 10mil) Between Pad RV101-1(690.945mil,177.165mil) on Bottom Layer And Track (710.63mil,157.48mil)(710.63mil,196.85mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [5.374mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2604.434mil|Location2.X=2612.101mil|Location1.Y=2150.327mil|Location2.Y=2157.994mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2604.434mil|Location2.X=2612.101mil|Location1.Y=2150.327mil|Location2.Y=2157.994mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 10mil) Between Pad RV101-2(651.575mil,177.165mil) on Bottom Layer And Text "RV101" (671.26mil,177.165mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2599.956mil|Location2.X=2611.206mil|Location1.Y=2130.202mil|Location2.Y=2141.452mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2599.956mil|Location2.X=2611.206mil|Location1.Y=2130.202mil|Location2.Y=2141.452mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (5.374mil &lt; 10mil) Between Pad RV101-2(651.575mil,177.165mil) on Bottom Layer And Track (631.89mil,157.48mil)(631.89mil,196.85mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [5.374mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2626.265mil|Location2.X=2637.515mil|Location1.Y=2126.53mil|Location2.Y=2137.78mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2626.265mil|Location2.X=2637.515mil|Location1.Y=2126.53mil|Location2.Y=2137.78mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad RV101-2(651.575mil,177.165mil) on Bottom Layer And Track (631.89mil,157.48mil)(710.63mil,157.48mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2602.643mil|Location2.X=2613.893mil|Location1.Y=2153.558mil|Location2.Y=2164.808mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2602.643mil|Location2.X=2613.893mil|Location1.Y=2153.558mil|Location2.Y=2164.808mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad RV101-2(651.575mil,177.165mil) on Bottom Layer And Track (631.89mil,196.85mil)(710.63mil,196.85mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2140.576mil|Location2.X=2151.826mil|Location1.Y=2799.493mil|Location2.Y=2810.743mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2140.576mil|Location2.X=2151.826mil|Location1.Y=2799.493mil|Location2.Y=2810.743mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (2.874mil &lt; 10mil) Between Pad RV102-1(190.945mil,826.772mil) on Bottom Layer And Text "RV102" (171.26mil,826.772mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [2.874mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2165.635mil|Location2.X=2176.885mil|Location1.Y=2776.137mil|Location2.Y=2787.387mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2165.635mil|Location2.X=2176.885mil|Location1.Y=2776.137mil|Location2.Y=2787.387mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad RV102-1(190.945mil,826.772mil) on Bottom Layer And Track (131.89mil,807.087mil)(210.63mil,807.087mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2142.013mil|Location2.X=2153.263mil|Location1.Y=2803.164mil|Location2.Y=2814.414mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2142.013mil|Location2.X=2153.263mil|Location1.Y=2803.164mil|Location2.Y=2814.414mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad RV102-1(190.945mil,826.772mil) on Bottom Layer And Track (131.89mil,846.457mil)(210.63mil,846.457mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2168.322mil|Location2.X=2179.572mil|Location1.Y=2779.808mil|Location2.Y=2791.058mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2168.322mil|Location2.X=2179.572mil|Location1.Y=2779.808mil|Location2.Y=2791.058mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (5.374mil &lt; 10mil) Between Pad RV102-1(190.945mil,826.772mil) on Bottom Layer And Track (210.63mil,807.087mil)(210.63mil,846.457mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [5.374mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2104.434mil|Location2.X=2112.101mil|Location1.Y=2799.933mil|Location2.Y=2807.6mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2104.434mil|Location2.X=2112.101mil|Location1.Y=2799.933mil|Location2.Y=2807.6mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 10mil) Between Pad RV102-2(151.575mil,826.772mil) on Bottom Layer And Text "RV102" (171.26mil,826.772mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2099.956mil|Location2.X=2111.206mil|Location1.Y=2779.808mil|Location2.Y=2791.058mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2099.956mil|Location2.X=2111.206mil|Location1.Y=2779.808mil|Location2.Y=2791.058mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (5.374mil &lt; 10mil) Between Pad RV102-2(151.575mil,826.772mil) on Bottom Layer And Track (131.89mil,807.087mil)(131.89mil,846.457mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [5.374mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2126.265mil|Location2.X=2137.515mil|Location1.Y=2776.137mil|Location2.Y=2787.387mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2126.265mil|Location2.X=2137.515mil|Location1.Y=2776.137mil|Location2.Y=2787.387mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad RV102-2(151.575mil,826.772mil) on Bottom Layer And Track (131.89mil,807.087mil)(210.63mil,807.087mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2102.643mil|Location2.X=2113.893mil|Location1.Y=2803.164mil|Location2.Y=2814.414mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2102.643mil|Location2.X=2113.893mil|Location1.Y=2803.164mil|Location2.Y=2814.414mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad RV102-2(151.575mil,826.772mil) on Bottom Layer And Track (131.89mil,846.457mil)(210.63mil,846.457mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2870.182mil|Location2.X=2877.849mil|Location1.Y=2293.908mil|Location2.Y=2301.575mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2870.182mil|Location2.X=2877.849mil|Location1.Y=2293.908mil|Location2.Y=2301.575mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 10mil) Between Pad W101-1(905.512mil,314.961mil) on Multi-Layer And Text "W101" (905.512mil,314.961mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2870.182mil|Location2.X=2877.849mil|Location1.Y=2451.389mil|Location2.Y=2459.055mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2870.182mil|Location2.X=2877.849mil|Location1.Y=2451.389mil|Location2.Y=2459.055mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 10mil) Between Pad W102-1(905.512mil,472.441mil) on Multi-Layer And Text "W102" (905.512mil,472.441mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2870.182mil|Location2.X=2877.849mil|Location1.Y=2608.869mil|Location2.Y=2616.535mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2870.182mil|Location2.X=2877.849mil|Location1.Y=2608.869mil|Location2.Y=2616.535mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 10mil) Between Pad W103-1(905.512mil,629.921mil) on Multi-Layer And Text "W103" (905.512mil,629.921mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mil]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br><a name="ID4GG4T34DFOPFCG4Q1NFZZIHADFEIJDU0IX3320WKDR2MUPVNRGF"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Silk to Silk (Clearance=10mil) (All),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2596.56mil|Location2.X=2604.227mil|Location1.Y=2161.521mil|Location2.Y=2169.188mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2596.56mil|Location2.X=2604.227mil|Location1.Y=2161.521mil|Location2.Y=2169.188mil|Absolute=True">Silk To Silk Clearance Constraint: (Collision &lt; 10mil) Between Text "RV101" (671.26mil,177.165mil) on Bottom Overlay And Track (631.89mil,157.48mil)(631.89mil,196.85mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2635.93mil|Location2.X=2643.597mil|Location1.Y=2161.521mil|Location2.Y=2169.188mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2635.93mil|Location2.X=2643.597mil|Location1.Y=2161.521mil|Location2.Y=2169.188mil|Absolute=True">Silk To Silk Clearance Constraint: (Collision &lt; 10mil) Between Text "RV101" (671.26mil,177.165mil) on Bottom Overlay And Track (631.89mil,196.85mil)(710.63mil,196.85mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2096.56mil|Location2.X=2104.227mil|Location1.Y=2811.127mil|Location2.Y=2818.794mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2096.56mil|Location2.X=2104.227mil|Location1.Y=2811.127mil|Location2.Y=2818.794mil|Absolute=True">Silk To Silk Clearance Constraint: (Collision &lt; 10mil) Between Text "RV102" (171.26mil,826.772mil) on Bottom Overlay And Track (131.89mil,807.087mil)(131.89mil,846.457mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2135.93mil|Location2.X=2143.597mil|Location1.Y=2811.127mil|Location2.Y=2818.794mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Repositorios\AFINADOR\02_Altium\B\TRST6_Jack.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2135.93mil|Location2.X=2143.597mil|Location1.Y=2811.127mil|Location2.Y=2818.794mil|Absolute=True">Silk To Silk Clearance Constraint: (Collision &lt; 10mil) Between Text "RV102" (171.26mil,826.772mil) on Bottom Overlay And Track (131.89mil,846.457mil)(210.63mil,846.457mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>
