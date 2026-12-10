@@ -1,0 +1,1 @@
+A: 287 pins; schematic discrepancies=0; PCB discrepancies=0

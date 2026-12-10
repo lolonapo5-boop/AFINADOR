@@ -1,0 +1,8 @@
+[Design]
+Version=1.0
+
+[Document1]
+DocumentPath=TRST6_Jack.SchDoc
+
+[Document2]
+DocumentPath=TRST6_Jack.PcbDoc
