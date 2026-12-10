@@ -1,0 +1,17 @@
+TRST6 · Continuación en otra PC · 10/12/2026
+Lorenzo Napoli · 6.º B Electrónica · AD21 + SolidWorks 2019
+
+El commit e799a6c ya contenía las bibliotecas, los planos y los archivos de referencia. La carpeta 02_Altium/B todavía no tiene PrjPcb, SchDoc ni PcbDoc. No hay un documento del jack abierto que deba recuperarse de Altium. Se detectó AD 21.9.2 con otro proyecto. No modificarlo. Comprobar las ventanas existentes antes de iniciar el programa.
+
+Próximo objetivo · punto 06 de AUDITORIA.txt y cierre de 04
+1. Usar una sola instancia de Altium. Abrir 02_Altium/Libreria_TRST6/TRST6.LibPkg y compilar. Si falla, guardar los diagnósticos y corregir únicamente las copias locales. AltiumLib externa es de solo lectura. El ensayo de lectura binaria comprobó 106 referencias, 40 símbolos, 298 pines, 20 huellas y 19 huellas con STEP. No se ha validado la importación en AD21.
+2. Generar por script un proyecto en 02_Altium/B con TRST6_Jack.PrjPcb, una única hoja TRST6_Jack.SchDoc A4 horizontal y TRST6_Jack.PcbDoc. No hay todavía un script de generación de estos tres documentos. Preferencia de Lorenzo por automatizarlo sin dibujar piezas a mano. No rutear, lo hará él.
+3. Fuentes eléctricas en output/TRST6_R03/Electronica/PCB_B.NET y 02_Altium/Libreria_TRST6/Indice.csv. J101 NMJ4HFD2_TR, RV101 y RV102 VAR0402_5V5, W101 a W103 PIN_CABLE_0.7. Confirmar los nombres exactos de símbolo en Indice.csv.
+   B_TIP  J101.1 RV101.1 W101.1 → J3.1 de A
+   GND    J101.3 RV101.2 RV102.2 W102.1 → J3.2
+   B_DET  J101.4 RV102.1 W103.1 → J3.3
+   J101.2 TN es NC intencional. Total 6 componentes, 11 pines, 10 conectados, 3 redes.
+4. En 02_Altium/Interfaces ver Interfaces.html, B_PERFIL.dxf y B_GUIA.dxf. Origen inferior izquierdo, mm, Top hacia el frente. FR-4 de 29 × 25,2 × 1,6. J101 en (0,15) con boca a izquierda. Dos NPTH Ø2,30 en (26,5 / 22) y (26,5 / 3). Los cuatro taladros del jack son Ø1,40 de huella, no duplicar las reservas STEP Ø1,50. Revisar desde Bottom la salida de cables y acceso a los tornillos. Las cajas de Estudio/Volumenes.txt solo prueban capacidad.
+5. Compilar y revisar ERC, transferir con ECO, colocar componentes, verificar jack y NPTH en 3D y ejecutar DRC antes del ruteo. Documentar conexiones pendientes esperadas. Guardar, cerrar y reabrir el proyecto para verificar enlaces relativos. No dar por listo hasta comprobar que los documentos funcionan en AD21.
+
+Decisiones vigentes · gabinete R04, dos AAA, OLED I²C y seis teclas. Mantener TPA2005D1, el módulo MAX98357A supera el espacio. En placa A usar revisión SW1_R05, con posición de pivotes aún provisional. Mantener dos proyectos separados y una hoja por placa. Bosquejos de anteproyecto fuera del alcance activo. GitHub para el intercambio, sin ZIP. No se ha confirmado sincronización del remoto. El commit local solo llegará a la otra computadora después de publicarlo y actualizar la copia de destino.

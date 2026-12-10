@@ -12,3 +12,4 @@ AltiumLib es externa y de solo lectura. En la otra PC configurar DBLib y sus rut
 Para ubicar las PCB abrir 02_Altium/Interfaces/Interfaces.html. Los DXF PERFIL y GUIA están separados.
 03 · Variante de llave y corredera en 02_Altium/A/SW1_R05/LEEME.txt. Revisar antes de capturar SW1. En R05 cambia la asignación de 1 y 3.
 04 · Bibliotecas portables en 02_Altium/Libreria_TRST6. Ver LEEME.txt e Indice.csv antes de compilar TRST6.LibPkg. Para estas fuentes ya no se requiere DBLib instalada.
+Continuación · abrir 02_Altium/B/CONTINUAR.txt para retomar el proyecto del jack en AD21.
