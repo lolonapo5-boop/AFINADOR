@@ -1,0 +1,27 @@
+TRST6 · Reparto del trabajo antes de rutear · 10/12/2026
+Este criterio reemplaza la exigencia anterior de resolver toda la serigrafía antes de entregar. No se modificó placement en esta revisión.
+
+A CARGO DEL ASISTENTE
+M1. Verificar ensamble con las PCB pobladas realmente exportadas. Mantener perfil, espesor, nueve fijaciones libres en A y dos en B. Reservar cabezas de tornillo, columnas, separadores y acceso para desmontaje. No basta comprobar cajas de la BOM.
+M2. Asegurar seis tact switches SW2–7 centrados bajo K1–6 y altura de 5 mm, micrófono MK1 alineado con M02, posición y ambos extremos SW1/S02, y J101 contra abertura lateral y fijaciones de B. La distancia entre pivotes y cuerpo de SW1 sigue provisional. Debe cerrarse antes de rutear esa zona.
+M3. Definir cables, contrapartes y espacio de extracción para J1 pilas, J3 entrada, J4 parlante y W1–7 OLED. J2 SWD necesita acceso. Sus posiciones pueden cambiar hasta comprobar volumen con ficha y recorrido de cables. J1 fue desplazado en la última iteración, verificar que no salga del perfil. No confundir altura del conector solo con el conjunto enchufado.
+M4. Generar reservas de componentes y alturas por cara, incluida zona OLED, P03 y contactos AAA. La referencia de 11,4 mm detrás de A es bruta hasta la superficie exterior. No es altura libre uniforme.
+M5. Validar huella U2 antes de que Lorenzo la rutee. El control rectangular detecta separación de 0,1414 mm en tres esquinas contra regla de 0,1524. Determinar forma real de pads y ficha técnica. No dejar esta decisión a un cambio global de clearance.
+M6. Garantizar redes y vínculos de proyecto. Lectura directa encontró coincidencia de los 298 pines con R05 y 55 + 3 redes. Repetir tras cambios. Confirmar las reglas finales y entregar restricciones mecánicas claras. No regenerar los documentos con scripts antiguos una vez comenzado el ruteo.
+
+A CARGO DE LORENZO
+P1. Reubicar C14 respecto de C10 y C15 respecto de C9. Son capacitores del cristal, mantenerlos junto a Y1 y al MCU, con bucles cortos. Podés mover el grupo Y1/C14/C15 respetando el espacio permitido.
+P2. C23 contra R9, R7 contra R6 y R25 contra SW3. Mover los pasivos. SW3 queda fijo por la botonera. C23 debe permanecer cerca de su amplificador y R9 forma parte de la referencia analógica.
+P3. C19 invade la zona de fijación OLED. Mover C19 fuera de la reserva que debe entregar el asistente. No mover el agujero para resolverlo.
+P4. Revisar y acomodar el resto del placement eléctrico. Desacoplos junto a su pin de alimentación, lazo U1/L1/condensadores compacto, señales del micrófono y jack alejadas del regulador y salida clase D. Los pasivos son móviles, pero su cercanía eléctrica importa.
+P5. Serigrafías, comentarios, nombres, orientación visual y ajustes locales de máscara para tu fabricante. En B los dos varistores tienen puente de máscara de unos 0,197 mm contra regla de 0,254 mm. Revisar capacidad y ajuste, no implica por sí solo corto eléctrico.
+P6. Rutear, definir anchos por corriente, planos de masa, vías y DRC final. Las conexiones sin rutear son esperables ahora.
+
+HALLAZGOS Y EVIDENCIA
+Los conflictos de P1–P3 vienen del análisis geométrico directo de pads del PcbDoc guardado. Es conservador y requiere confirmación por forma real de pad en Altium.
+Altium terminó el script durante esta revisión. El informe A/DRC_previo.html nuevo enumera 485 avisos Silk To Solder Mask y 15 Silk To Silk. Eso no contradice ni invalida por sí solo el análisis de pads. Un informe sin errores eléctricos solo sirve para dar conformidad si se comprobó qué reglas se ejecutaron y las redes guardadas. No declarar cerrado el montaje por este DRC.
+B/DRC_previo.html registra conexiones sin rutear, máscara de varistores y serigrafías. Sus dos NPTH duplicados ya se eliminaron. No hay superposiciones entre pads en la comprobación conservadora actual.
+Los reportes PCB_audit.csv del pull quedaron anteriores a las reubicaciones. No usar sus coordenadas como placement actual.
+
+PRÓXIMO PASO
+El asistente cierra M1–M6 y fija solo las posiciones que condiciona el gabinete. Lorenzo organiza los pasivos y rutea dentro de esas reservas. Se puede avanzar con placement eléctrico, pero no fijar el ruteo de SW1, conectores o U2 hasta cerrar esas interfaces.

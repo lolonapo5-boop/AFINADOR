@@ -31,3 +31,10 @@ B tiene DRC_previo.html nuevo. Hay 7 conexiones pendientes de ruteo, avisos de s
 CerrarPCB.pas es una iteración, no ejecutar como solución final. El registro tmp/control_final.txt quedó en Inicio durante DRC de A. Evitar reejecutar si Altium sigue ocupado.
 preruteo.py sin argumentos comprueba redes, contorno, pads y taladros desde el binario. --apply modifica redes, reglas y serigrafía y requiere ambos PCB cerrados. Los informes PCB_audit.csv y Comparacion_R05.txt del pull son históricos hasta reexportar Validar.pas.
 No se modificaron esquemáticos ni se rutearon pistas. No hay validación final de ensamble ni DRC limpio.
+Criterio actualizado por Lorenzo · seguir ../AUDITORIA_REPARTO.txt. Serigrafía y placement de pasivos a cargo de Lorenzo. El asistente cierra interfaces mecánicas, conectores, alturas, huellas y redes. El DRC de A terminó después del commit b1240f0 y se conserva su informe actualizado.
+
+INSTRUCCIÓN VIGENTE PARA RETOMAR · 10/12/2026
+Lorenzo pidió guardar y commitear por poco uso restante. En este último turno no se modificó el diseño.
+Próxima sesión, por scripts, cerrar exclusivamente encaje mecánico de ambas PCB pobladas, posición y recorrido SW1, conectores con fichas y cables, acceso a programación, y huella STM32 U2. Validar contra modelos y fichas, guardar evidencia y actualizar reservas mecánicas. Los pasivos y la serigrafía los acomoda Lorenzo.
+Usar AUDITORIA_REPARTO.txt como reparto vigente. No repetir los intentos de acomodar pasivos de CerrarPCB.pas. No considerar terminados SW1 ni el encaje de los conectores. La distancia entre pivotes y cuerpo SW1 sigue siendo hipótesis. Para U2 verificar forma y separación real en esquinas contra datasheet antes de cambiar reglas.
+Releer git status y los documentos guardados al empezar. Los scripts de AD21 contienen rutas C:\Repositorios\AFINADOR. Adaptarlas si cambió la raíz. Revisar las ventanas existentes antes de abrir Altium y evitar lanzar instancias duplicadas. No ejecutar --apply de preruteo.py con las PCB abiertas ni después de que Lorenzo haya empezado a rutear.
