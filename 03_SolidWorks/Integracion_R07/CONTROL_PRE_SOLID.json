@@ -1,0 +1,20 @@
+{
+  "resultado": "APTO COMO REFERENCIA",
+  "comprobaciones": [
+    "81 piezas indexadas",
+    "13 reservas",
+    "81 nombres únicos",
+    "R01_base -> 03_SolidWorks/Mazos/R01_base_R06_cables.step",
+    "S02_capuchon -> 02_Altium/A/SW1_R05/S02_R05_OFF.step",
+    "K1_MODO -> 03_SolidWorks/Teclas_7mm/K1_MODO.step",
+    "conjunto 20.78 MiB"
+  ],
+  "incidencias": [],
+  "sha256_conjunto": "56cfdc69c54f8ff0963bd9f9ea3ab7bff3a4b1b1ddee888027c47f1646f72471",
+  "no_validado": [
+    "PCB pobladas exportadas de Altium",
+    "tolerancias comerciales",
+    "relaciones nativas de SolidWorks",
+    "diámetro real del cable OLED"
+  ]
+}
