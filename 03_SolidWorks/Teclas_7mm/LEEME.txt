@@ -1,0 +1,15 @@
+TRST6 · Teclas para tact original de biblioteca · 11/12/2026
+
+Cambios aplicados
+SW2–SW7 conservan huella y posición. La PcbLib local TACT SWITCH es copia idéntica de la original. Se incrustó TACTSWITCH.step en TRST6_Main.PcbDoc y se corrigieron sus seis cuerpos en ambos dominios 3D. Sin cambios de pads, redes, textos ni placement.
+El modelo original mide 7 mm sobre la PCB y sus terminales sobresalen 3,5 mm por debajo. La cara de montaje está en Z14 del gabinete, por lo que el actuador llega a Z7. El eje y los cuatro terminales se mantienen como en la biblioteca. La ligera traslación del modelo de 0,052 mm corresponde a su origen original.
+K1–K6 mantienen cara exterior, leyendas y retención. Solo se acorta el extremo del empujador de Z8,85 a Z6,85. Separación nominal de 0,15 respecto del actuador en Z7.
+Cada tecla es un sólido válido. Se comprobaron las seis contra el STEP original colocado con giro 270° y transformación al gabinete. Volumen compartido cero en reposo. Control.txt guarda límites XYZ y cruce por pieza.
+Estos archivos reemplazan únicamente K1–K6 de R04. El tact de referencia de 5 mm del ensamble viejo debe reemplazarse al incorporar la placa que exportará Lorenzo. No duplicar tact y placa poblada. No se exportó ninguna placa ni se abrió SolidWorks.
+
+Límites pendientes
+El modelo original no identifica un MPN verificable. La mención previa TL1105AF160Q y la altura 5 mm quedan superadas para la botonera. No atribuir a ese MPN la geometría de 7 mm. Se requiere especificar un tact comercial compatible con esta huella, altura y recorrido antes de fabricar.
+El juego 0,15 es nominal. No prueba retorno, tolerancias ni fuerza. Falta definir carrera real y flexión de silicona para validar el accionamiento y tope. No se deformó el STEP como si simulase un elastómero.
+No se validó la PCB actualizada dentro de Altium por instrucción de trabajar sin aplicaciones. Su estructura binaria, el STEP comprimido y la conservación de los otros streams fueron comprobados.
+Los scripts guardados son de esta sesión. restaurar_tact.py requiere olefile y pywin32, biblioteca original en C:/BIBLIOTECA. No reejecutarlo sobre esta revisión sin adaptarlo, verifica seis cuerpos previos de 5 mm antes de escribir. adaptar_teclas_7mm.py depende de los auxiliares locales tmp y Open CASCADE. Los STEP entregados son autónomos.
+11/12 · Cambio solicitado por Lorenzo. El extremo del empujador es ahora Z7,00, contacto nominal con el tact. Control.txt y seis STEP actualizados reemplazan las cifras anteriores de Z6,85 y holgura 0,15.
