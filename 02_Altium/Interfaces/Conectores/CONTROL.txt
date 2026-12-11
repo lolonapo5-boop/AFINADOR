@@ -1,0 +1,21 @@
+TRST6 · Interfaces revisadas · 11/12
+J1 corregido de u119 a u100, v8, Bottom. Centro global X110 Y62, sustrato Z15,6. El script conserva redes, pads y atributos y traslada juntos cuerpo y primitivas.
+J3 continúa u26 v40, global X36 Y30.
+J4 continúa u110 v29, global X120 Y41.
+
+Reservas digitales, no STEP de placas
+J1 · X105–115, Y59–65, Z15,6–21,6.
+J3 · X31–41, Y27–33, Z15,6–21,6.
+J4 · X114,5–125,5, Y35–47, Z15,6–23,6.
+Se comprobaron por intersección contra F01, R01, R02, R03, B01 y B02. Los 18 resultados son cero. Son cajas conservadoras de montaje, sin mangueras ni volumen de extracción.
+No ubicar nuevos componentes dentro de esas reservas. Revisar el acceso con la tapa abierta antes de decidir la dirección de los cables.
+
+Contrapartes J1 y J3
+Molex 510210200 y 510210300, respectivamente, para headers serie 53398. El dibujo Molex de conjunto indica 5,75 mm de altura nominal, cubiertos por reserva de 6 mm. Los cables agregan altura y radio de curva. No se declaró cerrado ese recorrido.
+Fuentes
+https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/533/53398/533980271_sd.pdf
+https://www.molex.com/en-us/products/series-chart/51021
+
+Pendiente de cierre
+SW1 conserva hipótesis de pivotes respecto del frente. Se localizó un modelo ofertado en https://www.snapeda.com/parts/JS102011SAQN/C%26K/view-part/ pero no se obtuvo su geometría. No sustituir esa cota por una certeza.
+J4 requiere comprobar contraparte exacta y salida de cables. J2 acceso de programación por tapa abierta. No se exportaron placas ni se abrió ninguna aplicación.
