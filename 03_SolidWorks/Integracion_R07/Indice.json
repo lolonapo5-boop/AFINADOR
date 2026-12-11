@@ -1,0 +1,1136 @@
+[
+  {
+    "pieza": "A01_placa_principal",
+    "origen": "output/TRST6_R04/Piezas/A01_placa_principal.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/A01_placa_principal.step",
+    "caja_mm": [
+      10.0,
+      3.0,
+      14.0,
+      128.0,
+      70.0,
+      15.6
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "B01_placa_jack",
+    "origen": "output/TRST6_R04/Piezas/B01_placa_jack.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/B01_placa_jack.step",
+    "caja_mm": [
+      2.0,
+      10.8,
+      19.5,
+      31.0,
+      36.0,
+      21.1
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "B02_jack_NMJ4HFD2",
+    "origen": "output/TRST6_R04/Piezas/B02_jack_NMJ4HFD2.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/B02_jack_NMJ4HFD2.step",
+    "caja_mm": [
+      -6.85,
+      11.9,
+      2.485,
+      26.0,
+      30.1,
+      23.5
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "BAT1_AAA",
+    "origen": "output/TRST6_R04/Piezas/BAT1_AAA.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/BAT1_AAA.step",
+    "caja_mm": [
+      22.4,
+      74.25,
+      14.0,
+      66.9,
+      84.75,
+      24.5
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "BAT2_AAA",
+    "origen": "output/TRST6_R04/Piezas/BAT2_AAA.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/BAT2_AAA.step",
+    "caja_mm": [
+      76.4,
+      74.25,
+      14.0,
+      120.9,
+      84.75,
+      24.5
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "C1_resorte",
+    "origen": "output/TRST6_R04/Piezas/C1_resorte.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/C1_resorte.step",
+    "caja_mm": [
+      15.8,
+      75.5,
+      15.25,
+      22.4,
+      83.5,
+      23.25
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "C2_boton",
+    "origen": "output/TRST6_R04/Piezas/C2_boton.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/C2_boton.step",
+    "caja_mm": [
+      66.9,
+      75.5,
+      15.25,
+      68.2,
+      83.5,
+      23.25
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "C3_resorte",
+    "origen": "output/TRST6_R04/Piezas/C3_resorte.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/C3_resorte.step",
+    "caja_mm": [
+      69.8,
+      75.5,
+      15.25,
+      76.4,
+      83.5,
+      23.25
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "C4_boton",
+    "origen": "output/TRST6_R04/Piezas/C4_boton.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/C4_boton.step",
+    "caja_mm": [
+      120.9,
+      75.5,
+      15.25,
+      122.2,
+      83.5,
+      23.25
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "D01_OLED_2_42",
+    "origen": "output/TRST6_R04/Piezas/D01_OLED_2_42.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/D01_OLED_2_42.step",
+    "caja_mm": [
+      38.2392,
+      5.4892,
+      2.6,
+      99.7608,
+      45.0108,
+      10.1
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "D02_separador_1",
+    "origen": "output/TRST6_R04/Piezas/D02_separador_1.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/D02_separador_1.step",
+    "caja_mm": [
+      38.9,
+      6.65,
+      9.6,
+      43.6,
+      11.35,
+      14.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "D02_separador_2",
+    "origen": "output/TRST6_R04/Piezas/D02_separador_2.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/D02_separador_2.step",
+    "caja_mm": [
+      38.9,
+      39.15,
+      9.6,
+      43.6,
+      43.85,
+      14.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "D02_separador_3",
+    "origen": "output/TRST6_R04/Piezas/D02_separador_3.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/D02_separador_3.step",
+    "caja_mm": [
+      94.4,
+      6.65,
+      9.6,
+      99.1,
+      11.35,
+      14.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "D02_separador_4",
+    "origen": "output/TRST6_R04/Piezas/D02_separador_4.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/D02_separador_4.step",
+    "caja_mm": [
+      94.4,
+      39.15,
+      9.6,
+      99.1,
+      43.85,
+      14.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "F01_frente",
+    "origen": "output/TRST6_R04/Piezas/F01_frente.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/F01_frente.step",
+    "caja_mm": [
+      -0.0,
+      -0.0,
+      -0.0,
+      138.0,
+      90.0,
+      17.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "F02_acrilico",
+    "origen": "output/TRST6_R04/Piezas/F02_acrilico.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/F02_acrilico.step",
+    "caja_mm": [
+      36.8,
+      4.3,
+      0.1,
+      101.2,
+      45.7,
+      1.1
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "F03_cinta",
+    "origen": "output/TRST6_R04/Piezas/F03_cinta.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/F03_cinta.step",
+    "caja_mm": [
+      37.0,
+      4.5,
+      1.1,
+      101.0,
+      45.5,
+      1.25
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "K1_MODO",
+    "origen": "03_SolidWorks/Teclas_7mm/K1_MODO.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/K1_MODO.step",
+    "caja_mm": [
+      9.6,
+      51.0,
+      -1.35,
+      26.4,
+      63.0,
+      7.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "K2_AJUSTE",
+    "origen": "03_SolidWorks/Teclas_7mm/K2_AJUSTE.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/K2_AJUSTE.step",
+    "caja_mm": [
+      29.6,
+      51.0,
+      -1.35,
+      46.4,
+      63.0,
+      7.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "K3_menos",
+    "origen": "03_SolidWorks/Teclas_7mm/K3_menos.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/K3_menos.step",
+    "caja_mm": [
+      49.6,
+      51.0,
+      -1.35,
+      66.4,
+      63.0,
+      7.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "K4_mas",
+    "origen": "03_SolidWorks/Teclas_7mm/K4_mas.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/K4_mas.step",
+    "caja_mm": [
+      69.6,
+      51.0,
+      -1.35,
+      86.4,
+      63.0,
+      7.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "K5_TAP",
+    "origen": "03_SolidWorks/Teclas_7mm/K5_TAP.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/K5_TAP.step",
+    "caja_mm": [
+      89.6,
+      51.0,
+      -1.35,
+      106.4,
+      63.0,
+      7.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "K6_INICIO",
+    "origen": "03_SolidWorks/Teclas_7mm/K6_INICIO.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/K6_INICIO.step",
+    "caja_mm": [
+      109.6,
+      51.0,
+      -1.35,
+      128.4,
+      63.0,
+      7.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "L01_calco_marca",
+    "origen": "output/TRST6_R04/Piezas/L01_calco_marca.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/L01_calco_marca.step",
+    "caja_mm": [
+      10.0,
+      8.0,
+      -0.15,
+      30.0,
+      15.0,
+      0.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "L02_calco_datos",
+    "origen": "output/TRST6_R04/Piezas/L02_calco_datos.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/L02_calco_datos.step",
+    "caja_mm": [
+      40.0,
+      23.0,
+      27.0,
+      98.0,
+      47.0,
+      27.15
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "L03_calco_pilas",
+    "origen": "output/TRST6_R04/Piezas/L03_calco_pilas.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/L03_calco_pilas.step",
+    "caja_mm": [
+      33.0,
+      75.5,
+      27.0,
+      105.0,
+      83.5,
+      27.15
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "M01_microfono_CMC9745",
+    "origen": "output/TRST6_R04/Piezas/M01_microfono_CMC9745.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/M01_microfono_CMC9745.step",
+    "caja_mm": [
+      15.15,
+      40.15,
+      9.5,
+      24.85,
+      49.85,
+      18.5
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "M02_conducto_mic",
+    "origen": "output/TRST6_R04/Piezas/M02_conducto_mic.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/M02_conducto_mic.step",
+    "caja_mm": [
+      14.5,
+      39.5,
+      2.0,
+      25.5,
+      50.5,
+      9.5
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "P01_parlante_CMS2207",
+    "origen": "output/TRST6_R04/Piezas/P01_parlante_CMS2207.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/P01_parlante_CMS2207.step",
+    "caja_mm": [
+      104.75,
+      14.75,
+      2.8,
+      128.84,
+      37.25,
+      9.8
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "P02_aro_espuma",
+    "origen": "output/TRST6_R04/Piezas/P02_aro_espuma.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/P02_aro_espuma.step",
+    "caja_mm": [
+      104.8,
+      14.8,
+      2.0,
+      127.2,
+      37.2,
+      2.8
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "P03_apoyo_espuma",
+    "origen": "output/TRST6_R04/Piezas/P03_apoyo_espuma.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/P03_apoyo_espuma.step",
+    "caja_mm": [
+      108.7,
+      18.7,
+      9.8,
+      123.3,
+      33.3,
+      14.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R01_base",
+    "origen": "03_SolidWorks/Mazos/R01_base_R06_cables.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R01_base.step",
+    "caja_mm": [
+      -0.0,
+      -0.0,
+      4.0,
+      138.0,
+      90.0,
+      33.5
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R02_tapa_pilas",
+    "origen": "output/TRST6_R04/Piezas/R02_tapa_pilas.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R02_tapa_pilas.step",
+    "caja_mm": [
+      10.25,
+      71.75,
+      25.5,
+      127.75,
+      87.25,
+      27.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R03_soporte",
+    "origen": "output/TRST6_R04/Piezas/R03_soporte.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R03_soporte.step",
+    "caja_mm": [
+      31.3,
+      11.6539,
+      29.0,
+      106.7,
+      70.5,
+      33.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R04_tope_1",
+    "origen": "output/TRST6_R04/Piezas/R04_tope_1.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R04_tope_1.step",
+    "caja_mm": [
+      39.0,
+      63.0,
+      26.6,
+      52.0,
+      67.0,
+      29.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R04_tope_2",
+    "origen": "output/TRST6_R04/Piezas/R04_tope_2.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R04_tope_2.step",
+    "caja_mm": [
+      86.0,
+      63.0,
+      26.6,
+      99.0,
+      67.0,
+      29.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R05_patin_1",
+    "origen": "output/TRST6_R04/Piezas/R05_patin_1.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R05_patin_1.step",
+    "caja_mm": [
+      11.0,
+      5.0,
+      26.6,
+      18.0,
+      11.0,
+      34.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R05_patin_2",
+    "origen": "output/TRST6_R04/Piezas/R05_patin_2.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R05_patin_2.step",
+    "caja_mm": [
+      11.0,
+      63.0,
+      26.6,
+      18.0,
+      69.0,
+      34.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R05_patin_3",
+    "origen": "output/TRST6_R04/Piezas/R05_patin_3.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R05_patin_3.step",
+    "caja_mm": [
+      120.0,
+      5.0,
+      26.6,
+      127.0,
+      11.0,
+      34.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R05_patin_4",
+    "origen": "output/TRST6_R04/Piezas/R05_patin_4.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R05_patin_4.step",
+    "caja_mm": [
+      120.0,
+      63.0,
+      26.6,
+      127.0,
+      69.0,
+      34.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R06_arandela_1",
+    "origen": "output/TRST6_R04/Piezas/R06_arandela_1.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R06_arandela_1.step",
+    "caja_mm": [
+      31.0,
+      15.0,
+      29.0,
+      31.3,
+      19.0,
+      33.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R06_arandela_2",
+    "origen": "output/TRST6_R04/Piezas/R06_arandela_2.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R06_arandela_2.step",
+    "caja_mm": [
+      106.7,
+      15.0,
+      29.0,
+      107.0,
+      19.0,
+      33.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R07_antideslizante_1",
+    "origen": "output/TRST6_R04/Piezas/R07_antideslizante_1.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R07_antideslizante_1.step",
+    "caja_mm": [
+      22.0,
+      87.8,
+      26.6,
+      36.0,
+      89.6,
+      28.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "R07_antideslizante_2",
+    "origen": "output/TRST6_R04/Piezas/R07_antideslizante_2.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/R07_antideslizante_2.step",
+    "caja_mm": [
+      102.0,
+      87.8,
+      26.6,
+      116.0,
+      89.6,
+      28.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "S02_capuchon_encendido",
+    "origen": "02_Altium/A/SW1_R05/S02_R05_OFF.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/S02_capuchon_encendido.step",
+    "caja_mm": [
+      104.95,
+      -1.5,
+      7.8,
+      117.05,
+      2.95,
+      16.4
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T01_cierre_1",
+    "origen": "output/TRST6_R04/Piezas/T01_cierre_1.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T01_cierre_1.step",
+    "caja_mm": [
+      3.8,
+      4.8,
+      8.6,
+      8.2,
+      9.2,
+      26.4
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T01_cierre_2",
+    "origen": "output/TRST6_R04/Piezas/T01_cierre_2.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T01_cierre_2.step",
+    "caja_mm": [
+      3.8,
+      61.8,
+      8.6,
+      8.2,
+      66.2,
+      26.4
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T01_cierre_3",
+    "origen": "output/TRST6_R04/Piezas/T01_cierre_3.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T01_cierre_3.step",
+    "caja_mm": [
+      3.8,
+      80.8,
+      8.6,
+      8.2,
+      85.2,
+      26.4
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T01_cierre_4",
+    "origen": "output/TRST6_R04/Piezas/T01_cierre_4.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T01_cierre_4.step",
+    "caja_mm": [
+      129.8,
+      4.8,
+      8.6,
+      134.2,
+      9.2,
+      26.4
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T01_cierre_5",
+    "origen": "output/TRST6_R04/Piezas/T01_cierre_5.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T01_cierre_5.step",
+    "caja_mm": [
+      129.8,
+      61.8,
+      8.6,
+      134.2,
+      66.2,
+      26.4
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T01_cierre_6",
+    "origen": "output/TRST6_R04/Piezas/T01_cierre_6.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T01_cierre_6.step",
+    "caja_mm": [
+      129.8,
+      80.8,
+      8.6,
+      134.2,
+      85.2,
+      26.4
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T02_placaA_1",
+    "origen": "output/TRST6_R04/Piezas/T02_placaA_1.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T02_placaA_1.step",
+    "caja_mm": [
+      33.0,
+      6.0,
+      7.6,
+      37.0,
+      10.0,
+      17.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T02_placaA_2",
+    "origen": "output/TRST6_R04/Piezas/T02_placaA_2.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T02_placaA_2.step",
+    "caja_mm": [
+      122.0,
+      6.0,
+      7.6,
+      126.0,
+      10.0,
+      17.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T02_placaA_3",
+    "origen": "output/TRST6_R04/Piezas/T02_placaA_3.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T02_placaA_3.step",
+    "caja_mm": [
+      12.0,
+      65.0,
+      7.6,
+      16.0,
+      69.0,
+      17.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T02_placaA_4",
+    "origen": "output/TRST6_R04/Piezas/T02_placaA_4.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T02_placaA_4.step",
+    "caja_mm": [
+      66.0,
+      65.0,
+      7.6,
+      70.0,
+      69.0,
+      17.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T02_placaA_5",
+    "origen": "output/TRST6_R04/Piezas/T02_placaA_5.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T02_placaA_5.step",
+    "caja_mm": [
+      122.0,
+      65.0,
+      7.6,
+      126.0,
+      69.0,
+      17.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T03_oled_1",
+    "origen": "output/TRST6_R04/Piezas/T03_oled_1.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T03_oled_1.step",
+    "caja_mm": [
+      39.0,
+      6.75,
+      7.6,
+      43.5,
+      11.25,
+      17.2
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T03_oled_2",
+    "origen": "output/TRST6_R04/Piezas/T03_oled_2.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T03_oled_2.step",
+    "caja_mm": [
+      39.0,
+      39.25,
+      7.6,
+      43.5,
+      43.75,
+      17.2
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T03_oled_3",
+    "origen": "output/TRST6_R04/Piezas/T03_oled_3.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T03_oled_3.step",
+    "caja_mm": [
+      94.5,
+      6.75,
+      7.6,
+      99.0,
+      11.25,
+      17.2
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T03_oled_4",
+    "origen": "output/TRST6_R04/Piezas/T03_oled_4.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T03_oled_4.step",
+    "caja_mm": [
+      94.5,
+      39.25,
+      7.6,
+      99.0,
+      43.75,
+      17.2
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T04_placaB_1",
+    "origen": "output/TRST6_R04/Piezas/T04_placaB_1.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T04_placaB_1.step",
+    "caja_mm": [
+      26.5,
+      12.0,
+      18.1,
+      30.5,
+      16.0,
+      24.5
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T04_placaB_2",
+    "origen": "output/TRST6_R04/Piezas/T04_placaB_2.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T04_placaB_2.step",
+    "caja_mm": [
+      26.5,
+      31.0,
+      18.1,
+      30.5,
+      35.0,
+      24.5
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T05_tapa_1",
+    "origen": "output/TRST6_R04/Piezas/T05_tapa_1.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T05_tapa_1.step",
+    "caja_mm": [
+      10.5,
+      77.5,
+      21.0,
+      14.5,
+      81.5,
+      28.4
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T05_tapa_2",
+    "origen": "output/TRST6_R04/Piezas/T05_tapa_2.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T05_tapa_2.step",
+    "caja_mm": [
+      123.5,
+      77.5,
+      21.0,
+      127.5,
+      81.5,
+      28.4
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T06_eje_der",
+    "origen": "output/TRST6_R04/Piezas/T06_eje_der.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T06_eje_der.step",
+    "caja_mm": [
+      102.0,
+      15.0,
+      29.0,
+      113.4,
+      19.0,
+      33.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "T06_eje_izq",
+    "origen": "output/TRST6_R04/Piezas/T06_eje_izq.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/T06_eje_izq.step",
+    "caja_mm": [
+      24.6,
+      15.0,
+      29.0,
+      36.0,
+      19.0,
+      33.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "S01_cuerpo_fijo",
+    "origen": "03_SolidWorks/SW1/S01a_cuerpo_fijo.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/S01_cuerpo_fijo.step",
+    "caja_mm": [
+      107.5,
+      3.5,
+      10.5,
+      116.5,
+      8.4,
+      14.8
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "S01_actuador_OFF",
+    "origen": "03_SolidWorks/SW1/S01b_actuador_OFF.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/S01_actuador_OFF.step",
+    "caja_mm": [
+      110.25,
+      1.5,
+      11.5,
+      111.75,
+      3.5,
+      13.0
+    ],
+    "tipo": "pieza"
+  },
+  {
+    "pieza": "J4_PHR2_reserva",
+    "origen": "03_SolidWorks/Mazos/J4_PHR2_reserva_montada.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/J4_PHR2_reserva.step",
+    "caja_mm": [
+      114.15,
+      38.7,
+      16.45,
+      119.95,
+      45.55,
+      20.95
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "BAT_NEG_reserva",
+    "origen": "03_SolidWorks/Mazos/BAT_NEG_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/BAT_NEG_reserva.step",
+    "caja_mm": [
+      18.55,
+      61.9552,
+      20.9522,
+      109.85,
+      77.45,
+      24.45
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "BAT_POS_reserva",
+    "origen": "03_SolidWorks/Mazos/BAT_POS_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/BAT_POS_reserva.step",
+    "caja_mm": [
+      110.2,
+      61.9552,
+      20.9522,
+      122.45,
+      77.45,
+      24.45
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "BAT_SERIE_reserva",
+    "origen": "03_SolidWorks/Mazos/BAT_SERIE_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/BAT_SERIE_reserva.step",
+    "caja_mm": [
+      67.8256,
+      76.55,
+      23.0004,
+      72.45,
+      77.45,
+      24.45
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "ENTRADA_reserva",
+    "origen": "03_SolidWorks/Mazos/ENTRADA_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/ENTRADA_reserva.step",
+    "caja_mm": [
+      24.0,
+      20.0,
+      20.405,
+      37.0,
+      38.0,
+      23.1
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "OLED_1_reserva",
+    "origen": "03_SolidWorks/Mazos/OLED_1_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/OLED_1_reserva.step",
+    "caja_mm": [
+      33.5,
+      20.7,
+      8.1,
+      129.2,
+      47.3,
+      24.1
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "OLED_2_reserva",
+    "origen": "03_SolidWorks/Mazos/OLED_2_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/OLED_2_reserva.step",
+    "caja_mm": [
+      34.2,
+      21.95,
+      8.1,
+      130.1,
+      48.2,
+      24.1
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "OLED_3_reserva",
+    "origen": "03_SolidWorks/Mazos/OLED_3_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/OLED_3_reserva.step",
+    "caja_mm": [
+      34.9,
+      23.2,
+      8.1,
+      131.0,
+      49.1,
+      24.1
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "OLED_4_reserva",
+    "origen": "03_SolidWorks/Mazos/OLED_4_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/OLED_4_reserva.step",
+    "caja_mm": [
+      35.6,
+      24.45,
+      8.1,
+      131.9,
+      50.0,
+      24.1
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "OLED_5_reserva",
+    "origen": "03_SolidWorks/Mazos/OLED_5_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/OLED_5_reserva.step",
+    "caja_mm": [
+      36.3,
+      25.7,
+      8.1,
+      132.8,
+      50.9,
+      24.1
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "OLED_6_reserva",
+    "origen": "03_SolidWorks/Mazos/OLED_6_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/OLED_6_reserva.step",
+    "caja_mm": [
+      37.0,
+      26.95,
+      8.1,
+      133.7,
+      51.8,
+      24.1
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "OLED_7_reserva",
+    "origen": "03_SolidWorks/Mazos/OLED_7_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/OLED_7_reserva.step",
+    "caja_mm": [
+      37.7,
+      28.2,
+      8.1,
+      134.6,
+      52.7,
+      24.1
+    ],
+    "tipo": "reserva"
+  },
+  {
+    "pieza": "SPK_reserva",
+    "origen": "03_SolidWorks/Mazos/SPK_reserva.step",
+    "archivo": "03_SolidWorks/Integracion_R07/Piezas/SPK_reserva.step",
+    "caja_mm": [
+      115.95,
+      24.9,
+      4.4,
+      131.6,
+      38.7,
+      19.8
+    ],
+    "tipo": "reserva"
+  }
+]
