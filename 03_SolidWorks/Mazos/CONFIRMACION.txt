@@ -1,0 +1,4 @@
+Cables y contrapartes — revisión 11/12/2026
+Los volúmenes nominales de PHR-2 y los 12 corredores tienen cero intersecciones en las pruebas guardadas. Eso permite armar el ensamble digital. No están comprobados el diámetro real del cable OLED incluido, el radio mínimo de sus curvas, el engarce PH ni la tolerancia de extracción del alojamiento real. La reserva OLED usa Ø0,60 mm por conductor: medir el cable y repetir el control si es mayor. No convertir las longitudes de eje en longitudes de corte.
+Fuente JST PH: https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
+Fuente OLED: https://www.waveshare.com/2.42inch-oled-module.htm

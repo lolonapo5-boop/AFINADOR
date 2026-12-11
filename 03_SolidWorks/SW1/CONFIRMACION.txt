@@ -1,0 +1,4 @@
+SW1 JS102011SAQN — revisión documental 11/12/2026
+La ficha confirma 9,0 mm de ancho, 3,6 mm de profundidad, 6,8 mm entre pivotes y taladros de 0,9 mm. No acota de forma inequívoca la distancia entre línea de pivotes y frente del cuerpo. La cifra 1,25 mm del modelo sigue siendo una hipótesis. No es responsable declararla confirmada ni fabricar el gabinete con esa cota sin medir una muestra o conseguir CAD certificado.
+Fuente: https://www.mouser.com/datasheet/2/60/js-1382693.pdf
+El STEP nominal, huella y corredera quedan coherentes entre sí; Control.json valida sólo esa geometría.
