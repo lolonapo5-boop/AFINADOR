@@ -19,3 +19,5 @@ https://www.molex.com/en-us/products/series-chart/51021
 Pendiente de cierre
 SW1 conserva hipótesis de pivotes respecto del frente. Se localizó un modelo ofertado en https://www.snapeda.com/parts/JS102011SAQN/C%26K/view-part/ pero no se obtuvo su geometría. No sustituir esa cota por una certeza.
 J4 requiere comprobar contraparte exacta y salida de cables. J2 acceso de programación por tapa abierta. No se exportaron placas ni se abrió ninguna aplicación.
+
+11/12 · Esta comprobación de cajas es histórica. Para J4 prevalecen 03_SolidWorks/Mazos/LEEME.txt, J4_Control.json y Recorridos.json. Se identificó PHR-2 y se corrigió el centro de salida; la envolvente simplificada no certifica el acoplamiento comercial. SW1 actualizado en 03_SolidWorks/SW1.

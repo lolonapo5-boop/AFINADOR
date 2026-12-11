@@ -17,3 +17,5 @@ El MAX98357A de la base es un módulo con bornera propia, no el CI. El sólido c
 
 No publicar la biblioteca de terceros fuera del ámbito permitido por sus licencias. No se copió gl_LIB.mdb ni se modificó AltiumLib.
 11/12 · Corrección vigente de pulsadores. Se restauró la PcbLib original de 7 mm, que reemplaza la adaptación de 5 mm descrita arriba. El modelo está embebido en PCB A. TL1105AF160Q en el índice es identificación anterior pendiente de sustituir por el MPN compatible real. Ver 03_SolidWorks/Teclas_7mm/LEEME.txt.
+
+11/12 · SW1.step actualizado e incorporado tanto en TRST6_Local.PcbLib como en PCB A. Modelo nominal con pegs y actuador, sin cambiar pads/redes. La IntLib compilada histórica NO incorpora esta modificación: recompilar las fuentes o usar las PcbLib locales. Ver 03_SolidWorks/SW1/LEEME.txt para la cota aún asumida.

@@ -1,0 +1,5 @@
+A outline [22.0, 67.0, 118.0, 67.0, 118.0, -0.0, -0.0, -0.0, -0.0, 33.0, 22.0, 33.0, 22.0, 67.0]
+100 refs 287 pins 55 nets 302 pads 9 NPTH libres [(0.0, 'C14.1', 'C10.1'), (0.0, 'C19.1', 'Free.'), (0.0, 'C19.2', 'Free.')]
+B outline [-0.0, -0.0, -0.0, 25.2, 29.0, 25.2, 29.0, -0.0, -0.0, -0.0]
+6 refs 11 pins 3 nets 13 pads 2 NPTH libres [(0.4, 'RV101.1', 'RV101.2'), (0.4, 'RV102.1', 'RV102.2'), (0.565, 'J101.4', 'RV102.2')]
+Referencias 106 Simbolos 40 Pines 298 Huellas 20 Huellas con STEP 19

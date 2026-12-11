@@ -11,7 +11,7 @@ Reparto de tareas    02_Altium/AUDITORIA_REPARTO.txt
 Próxima sesión       ESTADO_ACTUAL.txt
 Informe              04_Informe/ACTUALIZACION.txt
 
-Ambos proyectos CAD existen y contienen un esquemático y una PCB sin rutear. El cierre mecánico sigue pendiente. Para continuar, usar los PcbDoc guardados. Los informes antiguos y los scripts de generación no deben sustituir cambios hechos después.
+Ambos proyectos CAD existen y contienen un esquemático y una PCB sin rutear. Las interfaces nominales y los recorridos están documentados en 03_SolidWorks; quedan los límites comerciales y la integración de PCB pobladas enumerados en ESTADO_ACTUAL.txt. Para continuar, usar los PcbDoc guardados. Los informes antiguos y los scripts de generación no deben sustituir cambios hechos después.
 
 Las bibliotecas portables contienen símbolos y huellas locales con STEP embebidos. Para abrir estos proyectos no hace falta conectar gl_LIB.mdb. La DBLib externa se conserva de solo lectura y sirve como procedencia. No modificar sus archivos.
 
@@ -21,3 +21,5 @@ La raíz de trabajo de esta PC es C:\Repositorios\AFINADOR. Los scripts de autom
 output/TRST6_R03 conserva el esquema documentado y los planos de referencia. Para SW1 prevalece 02_Altium/A/SW1_R05. output/TRST6_R04 contiene el gabinete nominal, sin la placa poblada definitiva ni el mazo. Su S02 se sustituye por una sola variante R05 al cerrar el ensamble.
 output/pdf contiene memorias antiguas. No son la entrega final. El ZIP de Claude es fuente histórica. Fuentes_aux y tmp contienen scripts auxiliares, no son requisitos para abrir Altium. tmp no se versiona.
 AUDITORIA.txt conserva la lista original de 22 puntos. ESTADO_ACTUAL.txt y AUDITORIA_REPARTO.txt actualizan su alcance y evitan repetir trabajo ya realizado.
+
+11/12 · SW1 embebido actualizado y mazos/base R06 en 03_SolidWorks. Leer ESTADO_ACTUAL.txt antes de continuar; prevalece sobre notas históricas. No instalar la IntLib anterior sin recompilar las PcbLib actualizadas.

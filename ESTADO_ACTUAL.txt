@@ -1,41 +1,34 @@
-TRST6 · Estado para retomar · 10/12/2026
+TRST6 · Estado vigente para continuar · 11/12/2026
 
-OBJETIVO INMEDIATO
-Cerrar por scripts únicamente las interfaces mecánicas de ambas PCB, SW1, conectores y la huella STM32 U2. Lorenzo se ocupa del placement de pasivos, serigrafía y ruteo. No regenerar documentos ni mover pasivos para perseguir un DRC totalmente limpio antes de entregarlos.
+ALCANCE Y REPARTO
+Trabajo actual por scripts. No abrir aplicaciones ni exportar STEP completos de PCB. Lorenzo coloca pasivos, acomoda serigrafía, rutea y hace el ensamble/animaciones de SolidWorks. AltiumLib externa solo lectura. Conservar los PrjPcb/SchDoc/PcbDoc existentes; no regenerar desde scripts históricos.
 
-PRÓXIMAS CUATRO TAREAS DEL ASISTENTE
-1. U2. Comprobar la huella local UFQFPN48_7X7_TR contra STM32.pdf y el PcbDoc. La detección conservadora encuentra 0,1414 mm en esquinas frente a regla 0,1524. Determinar si hay que corregir geometría o establecer una excepción justificada del encapsulado. Nunca relajar globalmente para ocultarlo.
-2. SW1. Cerrar la distancia entre pivotes y frente del JS102011SAQN y comprobar ambas posiciones de S01/S02. Los centros propuestos dependen de una cota todavía inferida. Mantener pin 1 VBAT, 2 RUN, 3 OFF_R de R05.
-3. Conectores. Verificar J1, J3, J4 con sus contrapartes, cables, polaridad, salida y extracción. Revisar J2 SWD. J1 fue desplazado en CerrarPCB.pas, su encaje actual debe comprobarse directamente. No tomar PCB_audit.csv antiguo como posición actual.
-4. Ensamble. Exportar STEP de ambos PCB actuales y verificar contra gabinete R04. Mantener las posiciones de seis teclas, micrófono, jack y fijaciones. Publicar reservas por cara y alturas útiles. La altura bruta hasta el exterior del gabinete no es el espacio disponible.
+REALIZADO
+A y B mantienen sus redes R05: 287 pines/55 redes y 11 pines/3 redes. U2 corregido previamente a pads 0,55 × 0,30. J1 corregido previamente a u100 v8. Seis tact originales de 7 mm y teclas en contacto nominal, sin estudio de carrera por decisión de Lorenzo.
+SW1: sustituida la caja extruida de A por un STEP embebido; biblioteca local actualizada. Cuerpo nominal de profundidad 3,6, pivotes y terminales de referencia; cuerpo y actuador separados para animar. 71 comprobaciones geométricas sin penetración en las posiciones nominales. Ver 03_SolidWorks/SW1.
+J4: contraparte identificada PHR-2; reserva de montaje independiente y centro de salida corregido a X117,05, no al origen del footprint X120. Ver 03_SolidWorks/Mazos.
+Mazos: recorridos parametrizados de alimentación, puente de AAA, entrada, parlante y siete líneas OLED. La base R06 incorpora dos canales de alimentación. La OLED rodea la espuma del parlante por el lateral derecho. No se eliminaron espumas ni fijaciones para hacer lugar.
 
-EVIDENCIA DISPONIBLE
-Los proyectos nativos llegaron en 40f2bf8. En b1240f0 se guardaron redes, correcciones y una iteración de placement. 872fb6a conserva la auditoría y el último DRC.
-Control directo de binarios compara 287 pines A y 11 B con R05. Existen 55 y 3 redes. A tiene nueve fijaciones NPTH libres y B dos. La corrección de duplicados de B está aplicada.
-Altium terminó Cierre.PrjScr. En A se generó DRC con 485 avisos Silk To Solder Mask y 15 Silk To Silk. Esto no equivale a validación del ensamble ni a cierre de los conflictos geométricos. B tiene además conexiones sin rutear y máscara de varistores.
-Ver 02_Altium/AUDITORIA_REPARTO.txt para los conflictos de pasivos que resolverá Lorenzo. No borrar esos hallazgos porque otro informe no los enumere.
+QUÉ USAR EN SOLIDWORKS
+Gabinete R04, reemplazando R01 por 03_SolidWorks/Mazos/R01_base_R06_cables.step; teclas por 03_SolidWorks/Teclas_7mm; corredera por S02_R05 (una sola variante). Los archivos nuevos son piezas/reservas individuales, no una exportación de las PCB.
+SW1 embebido contiene el actuador OFF. No duplicar ese componente al insertar una futura placa exportada. Las piezas de 03_SolidWorks/SW1 sirven para separar la animación.
+Recorridos.json y los STEP de reservas guían el tendido; no son mazos listos para fabricar. Las guías detallan conexiones, diámetros, extremos nominales y límites de comprobación.
 
-EJECUCIÓN
-Abrir la instancia existente de Altium antes de pensar en lanzar otra. Preferencia por scripts. No modificar PCB abiertos por fuera de Altium. Guardar y reabrir antes de comparar binarios.
-preruteo.py sin argumentos comprueba los PcbDoc actuales. --apply modifica archivos y no debe repetirse sin inspeccionar el script y el estado de ruteo.
-comparar.py compara reportes exportados, no los PcbDoc directamente. Los reportes del pull pueden estar desactualizados.
-CerrarPCB.pas contiene posiciones de una iteración con conflictos. No es un script final de preparación.
-La biblioteca debe seguir dentro del repositorio. AltiumLib externa es solo lectura.
-Al terminar, guardar, dejar evidencia y commit con contexto. Un commit local no publica por sí solo a GitHub.
+PENDIENTES CONCRETOS, EN ORDEN
+1. SW1 comercial: confirmar la distancia de 1,25 entre frente y pivotes. Sigue siendo hipótesis R05; la comprobación nominal no la demuestra. Si cambia, revisar conjunto huella/modelo/corredera, no mover solo la carcasa.
+2. Integración real de contrapartes: J4 tiene envolvente nominal, no CAD de terminales y enclavamiento; OLED usa el cable incluido y su pin 1 físico se debe contrastar con las etiquetas. Desarrollar extremos y curvas sin abandonar reservas. No declarar validados radios, tolerancias ni extracción por una simple intersección cero.
+3. Al terminar placement de Lorenzo, integrar los STEP de PCB que él exporte y comprobar sus componentes contra estas reservas. Los controles actuales usan sustratos y piezas mecánicas, no todos los cuerpos de las PCB pobladas. Pasivos y serigrafía siguen a cargo de Lorenzo.
+4. Compilar/abrir las fuentes actualizadas en AD21 cuando corresponda. La IntLib histórica no se recompiló en esta sesión; no instalarla como si incluyera los últimos STEP. Las PcbLib y el PcbDoc sí están actualizados y autocontenidos.
+5. Actualizar informe conforme a 04_Informe/ACTUALIZACION.txt: tact 7 mm, huella U2, SW1 nominal, base R06 y mazos. No presentar simulación geométrica como prueba de funcionamiento físico.
 
-NO PENDIENTE DE REHACER
-Ambos PrjPcb, SchDoc y PcbDoc ya existen. No volver a crearlos desde cero.
-No generar bosquejos en papel ni ZIP portátil.
-No implementar Bluetooth ni cambiar audio a módulo MAX98357A. Su altura montada excede el espacio.
-No afirmar prestaciones medidas o funcionamiento físico. El proyecto es digital.
-11/12 · Instrucción y hallazgo 3D
-Lorenzo exportará los STEP de las placas y realizará el ensamble/animaciones en SolidWorks. El asistente no debe exportar esos STEP ni trabajar en SolidWorks.
-Priorizar recuperación de cuerpos 3D en el PcbDoc antes de dar por terminado el montaje. SW2–SW7 ya usan TACT SWITCH de la biblioteca original mediante copia local. La PcbLib local declara Tact_5mm.step. En el PcbDoc los seis cuerpos declaran MODEL.EMBED=FALSE, altura 5 mm y un MODELID compartido. Hay una discrepancia de asociación respecto de la biblioteca. Las cajas grises no demuestran que la huella eléctrica sea otra. Comprobar carga y origen del modelo, comparar dimensiones con la pieza comercial y actualizar desde la biblioteca preservando pads, designadores, posiciones y redes.
-La copia de 5 mm se obtuvo recortando un STEP original de 7 mm. Es una representación provisional, no CAD certificado. Si se decide conservar el tact original de 7 mm, adaptar el empujador de silicona y recalcular recorrido, holgura y retención. No sustituir el tact sin revisar la pila de alturas.
-Los STEP de piezas del gabinete son geometría importada. No traen relaciones de posición ni historial nativo. Para una animación separar piezas que se desplazan, organizar el ensamble y crear relaciones y estudio de movimiento.
-11/12 · Tact original de 7 mm restaurado en PCB A y PcbLib local. Teclas K1–6 revisadas en 03_SolidWorks/Teclas_7mm. Ver LEEME para sustitución y límites. No usar el modelo local antiguo Tact_5mm.step. Falta identificar MPN del original y comprobar carrera real. Ninguna aplicación abierta ni placa STEP exportada.
-11/12 · Actualización de botonera y huella U2
-Por indicación de Lorenzo, las seis teclas terminan ahora en Z7, en contacto nominal con el tact original de 7 mm instalado desde Z14. Se verificó sólido válido y volumen de intersección cero. Reemplaza la holgura anterior de 0,15. No se requiere estudiar carrera para esta entrega digital.
-U2 · ST DS9716 Rev11 figura 50, página 118, distingue pad de 0,55 × 0,30, paso 0,50, ancho exterior 7,30, interior 6,20 y EP 5,60. La dimensión 0,75 señalada en el borde no es el largo del pad. Se corrigió 0,75 a 0,55 en las tres capas de los 48 pads en PCB y biblioteca, conservando centros en ±3,375. No se cambió la regla global. Redes de A y B verificadas después.
-Pendiente todavía SW1 y contrapartes de conectores. Atención J1 · el último script lo puso en u119 cuando A termina en u118. Antes de dar por listo, moverlo y revisar el conector enchufado. No usar CerrarPCB.pas como preparación final.
-11/12 · J1 corregido a u100 v8 en PCB. Redes verificadas. Reservas de J1/J3/J4 sin cruces contra carcasas y B, ver Interfaces/Conectores/CONTROL.txt. Siguen pendientes cota de pivotes SW1, mazos y contraparte de J4. No declarar cerrado el encaje completo.
+EVIDENCIA Y REPRODUCCIÓN
+03_SolidWorks/SW1/Control.json: SW1.
+03_SolidWorks/Mazos/Interferencias.json: mazos contra piezas.
+03_SolidWorks/Mazos/Cruces_mazos.json: mazos entre sí.
+03_SolidWorks/Mazos/J4_Control.json: reserva de contraparte.
+03_SolidWorks/Scripts/LEEME.txt: scripts y dependencias.
+02_Altium/Automatizacion/preruteo.py sin argumentos: redes reales del PcbDoc. --apply no debe repetirse sin revisar el estado.
+La auditoría de pasivos sigue en 02_Altium/AUDITORIA_REPARTO.txt. No usar reportes de placement viejos como posiciones actuales.
+
+GIT
+Commit local con contexto; no equivale a push. Revisar estado y subir antes de cambiar de computadora. Evitar edición paralela de binarios. No modificar documentos CAD abiertos desde scripts.

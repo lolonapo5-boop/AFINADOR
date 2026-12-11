@@ -1,0 +1,22 @@
+TRST6 · SW1 · revisión del 11/12/2026
+
+USO
+S01a_cuerpo_fijo.step queda fijo respecto de A.
+S01b_actuador_OFF.step y S01b_actuador_ON.step son alternativas de una misma pieza; no montar ambas.
+La corredera sigue siendo S02_R05_OFF/ON de 02_Altium/A/SW1_R05. Instalar una sola.
+En una futura exportación de PCB, SW1 ya incluirá cuerpo y actuador OFF: no duplicarlos con estas piezas. Para animar, usar el cuerpo separado y el actuador móvil.
+
+GEOMETRÍA
+Cuerpo nominal 9 × 3,6 × 3,5 mm, desde (107,5;3,5;10,5).
+Actuador de 1,5 × 2 × 1,5 mm, desde (110,25;1,5;11,5), carrera +2 en X.
+Pivotes Ø0,8 en (108,6;4,75) y (115,4;4,75), dentro de NPTH Ø0,9. Plano superior A Z14.
+Los terminales representados son simplificados; pads, redes y origen eléctrico permanecen iguales a R05.
+Se amplió el cuerpo de referencia de 3,5 a 3,6 mm de profundidad para coincidir con la ficha. La biblioteca local y el PCB guardado incluyen el STEP; se sustituyó la caja extruida del PCB.
+
+COMPROBACIÓN
+Control.json registra 71 intersecciones: siete posiciones de corredera/actuador, carcasas, OLED, cuerpo fijo y placa con sus dos NPTH reales. Volumen de penetración inferior a 0,001 mm³ en todos los casos. No es una simulación de deformación o tolerancias.
+
+LÍMITE QUE SIGUE ABIERTO
+Se conserva la distancia nominal frente–pivotes de 1,25 mm adoptada en R05. La ficha no la acota explícitamente y no se consiguió un STEP certificado del fabricante. El encaje está resuelto para esta geometría nominal, pero NO queda validada esa dimensión comercial. No fabricar a partir de esta hipótesis sin confirmarla. No ocultar este pendiente en la siguiente sesión.
+Fuente local: output/TRST6_R03/Mecanica/Fuentes/JS.pdf, dibujo JS102011SAQN SMD acodado.
+Fuente consultada: https://docs.rs-online.com/c890/A700000009339111.pdf

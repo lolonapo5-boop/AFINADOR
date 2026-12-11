@@ -1,0 +1,34 @@
+TRST6 · Cables y contraparte J4 · 11/12/2026
+
+QUÉ REPRESENTAN ESTOS ARCHIVOS
+Recorridos.json fija los ejes y radios de las reservas en mm globales: X derecha, Y abajo, Z hacia el interior desde el frente. Los STEP *_reserva son corredores tubulares, no mallas ni placas exportadas. Las uniones esféricas cierran los codos de la reserva; NO representan un radio de curvatura de un cable fabricado. Se deben redondear las curvas y desarrollar los extremos al modelar el mazo definitivo.
+Una reserva ENTRADA contiene tres conductores y SPK contiene dos; no son cables unipolares gruesos. OLED_1..7 son reservas individuales. El aislante seleccionado debe entrar en el diámetro previsto. Las longitudes calculadas son ejes nominales, no longitudes finales de corte.
+
+SUSTITUCIÓN DE PIEZAS
+Usar R01_base_R06_cables.step en lugar de R01_base de R04. Añade dos canales interiores cilíndricos Ø1,50, eje paralelo a Y, X19 y X122, Z24, desde Y70,5 a Y77. Permiten pasar los cables de alimentación hacia los contactos sin atraparlos con el portapilas. Conserva la forma exterior, fijaciones y tapa; no se sobrescribió R04.
+Conservar la espuma P03 y el parlante P01. Los cables OLED pasan por el lateral derecho y rodean la espuma.
+
+J4
+Contraparte JST PHR-2, dos contactos PH compatibles con la sección elegida (por ejemplo SPH-002T-P0.5S dentro de su rango de ficha). No sustituir por XH de 2,50 ni invertir el alojamiento.
+J4_PHR2_reserva_montada.step es una envolvente simplificada, no CAD comercial con pestañas y terminales. Mide 5,8 × 6,85 × 4,5 en X/Y/Z. Se reserva X114,15..119,95, Y38,70..45,55, Z16,45..20,95. Incluye la zona insertada dentro del header: no tratar su solape con el header como colisión entre materiales.
+Centro nominal de salida del par: (117,05;38,70;18,70), hacia -Y. El origen del footprint J4 (120;41) NO es el centro de la boca. El STEP embebido del header y los pads sitúan su centro transversal en X117,05; la boca mira hacia -Y. No mover el footprint para igualarlo al centro aparente.
+La profundidad de inserción del volumen es una reserva nominal, no una medición del alojamiento real. J4_Control.json verifica esta reserva contra nueve piezas en cinco posiciones (0, -2, -4, -6 y -8 mm en Y): 45 comprobaciones. No modela contactos ni certifica el recorrido continuo de extracción.
+J4 pin 1 SPK_P al positivo del parlante; pin 2 SPK_N al negativo. SPK_N no es GND. La etapa de salida es diferencial.
+Fuente: https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
+
+CONEXIONES
+J1-1 BAT_RAW → C4 (positivo del conjunto); J1-2 GND → C1. Unir C2 con C3 para las dos AAA en serie. BAT_POS y BAT_NEG siguen las salidas aproximadas de los alojamientos Molex 510210200. BAT_SERIE conecta los contactos centrales.
+J3-1 IN_RAW → B/W101, J3-2 GND → B/W102, J3-3 DET_RAW → B/W103. Contraparte 510210300. En B los pads están en X25, Y28/24/20, plano Bottom Z21,1. La reserva común cubre su abanico; completar las colas soldadas sin invertir la numeración.
+OLED: W1 V33, W2 GND, W3 SDA, W4 SCL, W5 GND (CS), W6 GND (DC), W7 OLED_RST. Conservar el cable que viene con el módulo. El fabricante denomina el conector MX1.25 7Pin; no comprar un GH por parecido. Las posiciones terminales de la reserva tienen paso 1,25 y centro Y24,75. Verificar el orden físico mirando las etiquetas del módulo antes de asignar colores: estos sólidos no certifican el pin 1.
+Fuente: https://www.waveshare.com/2.42inch-oled-module.htm
+
+MONTAJE
+Montar pantalla, parlante y teclas en el frente; tender los cables de la OLED antes de fijar A. Mantener los corredores superiores libres. Instalar B y su mazo; conectar los alojamientos de J1/J3/J4 con el gabinete abierto, sujetando el plástico y no tirando del cable. Guiar BAT por los dos canales interiores; conservar el puente entre contactos en la bandeja. Cerrar después la base. La tapa de pilas se retira sin desconectar un mazo. Para separar frente/base hay que abrir y desconectar los alojamientos; no se prevé que el cable limite la apertura.
+Las guías de STEP no incluyen fijaciones adhesivas. La extracción de J4 tiene cinco controles estáticos de su envolvente, no una simulación continua del conector real. No dejar el cable suelto en la unión perimetral ni debajo de las cabezas de tornillos.
+
+ALCANCE DE LA VALIDACIÓN
+Interferencias.json compara las reservas con piezas R04 (incluye tornillos, baterías, espumas y soportes), reemplazando la base por R06. Cruces_mazos.json compara reservas entre sí. Lista vacía significa cero penetraciones por encima de 0,001 mm³ en esa comparación, no una comprobación universal del producto.
+No incluye todos los componentes del PcbDoc poblado, la tolerancia acumulada, curvatura mínima del aislante, flexión al desmontar ni las colas de soldadura. Lorenzo ajusta pasivos y serigrafía; respetar las reservas antes de rutear. El ensamble con STEP de las PCB lo realizará Lorenzo.
+
+DIÁMETROS DE DISEÑO
+OLED: reserva Ø0,60 por conductor (aislante incluido). No se midió el diámetro del cable incluido; si lo excede, usar cable fino compatible o ampliar el recorrido y repetir las pruebas. No asumir que el cable comercial cabe por coincidir su paso de conector. Alimentación Ø0,90 por conductor, entrada Ø2,00 para el conjunto de tres, parlante Ø2,20 para el par. No son calibres AWG ni una especificación de crimpado.

@@ -1,0 +1,15 @@
+Scripts de interfaces · ejecutar desde la raíz del repositorio
+Python 3 con cadquery-ocp (módulo OCP) y numpy para geometría. olefile y pywin32 para modificar binarios AD21. No requieren abrir Altium ni SolidWorks. No exportan placas completas.
+
+Orden:
+python 03_SolidWorks/Scripts/definir_sw1.py
+python 02_Altium/Automatizacion/incorporar_sw1_3d.py
+python 03_SolidWorks/Scripts/definir_recorridos.py
+python 03_SolidWorks/Scripts/comprobar_mazos.py
+python 03_SolidWorks/Scripts/comprobar_conectores.py
+python 02_Altium/Automatizacion/preruteo.py
+python 02_Altium/Libreria_TRST6/verificar_lib.py
+python 03_SolidWorks/Scripts/registrar_validacion.py
+
+Los dos primeros regeneran el modelo y modifican la biblioteca y el PCB: ejecutar únicamente con los documentos cerrados. El actualizador verifica byte a byte que los streams ajenos a cuerpos/modelos no cambien; es idempotente. Los otros scripts sobrescriben sus propios resultados de geometría y auditoría. R04 y AltiumLib no se modifican.
+Interferencias.json/Cruces_mazos.json vacíos y Control.json con cero son condiciones necesarias de la comprobación nominal. No prueban manufacturabilidad. Leer límites en las guías antes de repetir.
