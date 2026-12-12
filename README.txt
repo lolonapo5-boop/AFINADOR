@@ -9,7 +9,8 @@ Guía mecánica        02_Altium/Interfaces/Interfaces.html
 Piezas del gabinete  output/TRST6_R04/Indice.html
 Reparto de tareas    02_Altium/AUDITORIA_REPARTO.txt
 Próxima sesión       ESTADO_ACTUAL.txt
-Informe              04_Informe/ACTUALIZACION.txt
+Informe editable     04_Informe/Prototipo_TRST6/TRST6_Informe_editable.docx
+Informe PDF          04_Informe/Prototipo_TRST6/TRST6_Informe.pdf
 
 Ambos proyectos CAD existen y contienen un esquemático y una PCB sin rutear. Las interfaces nominales y los recorridos están documentados en 03_SolidWorks; quedan los límites comerciales y la integración de PCB pobladas enumerados en ESTADO_ACTUAL.txt. Para continuar, usar los PcbDoc guardados. Los informes antiguos y los scripts de generación no deben sustituir cambios hechos después.
 
@@ -23,3 +24,5 @@ output/pdf contiene memorias antiguas. No son la entrega final. El ZIP de Claude
 AUDITORIA.txt conserva la lista original de 22 puntos. ESTADO_ACTUAL.txt y AUDITORIA_REPARTO.txt actualizan su alcance y evitan repetir trabajo ya realizado.
 
 11/12 · SW1 embebido actualizado y mazos/base R06 en 03_SolidWorks. Leer ESTADO_ACTUAL.txt antes de continuar; prevalece sobre notas históricas. No instalar la IntLib anterior sin recompilar las PcbLib actualizadas.
+
+12/12 · Prototipo del informe entregable redactado en 04_Informe/Prototipo_TRST6. DOCX editable, PDF, manuscrito y catálogo documental de las 106 referencias. Una sola vista CAD del producto cerrado. Leer LEEME.md antes de regenerar: el script no recupera ediciones manuales del DOCX. No se modificaron PCB ni piezas. El estado de los ensayos y del ensamble se diferencia de los valores de diseño.

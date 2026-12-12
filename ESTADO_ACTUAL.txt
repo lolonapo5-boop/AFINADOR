@@ -32,3 +32,8 @@ La auditoría de pasivos sigue en 02_Altium/AUDITORIA_REPARTO.txt. No usar repor
 
 GIT
 Commit local con contexto; no equivale a push. Revisar estado y subir antes de cambiar de computadora. Evitar edición paralela de binarios. No modificar documentos CAD abiertos desde scripts.
+
+INFORME · 12/12/2026
+Prototipo entregable redactado en 04_Informe/Prototipo_TRST6: DOCX editable y PDF de 21 páginas, 18 capítulos, una sola imagen del equipo cerrado y catálogo de las 106 referencias con 20 PDF técnicos disponibles. Las fichas restantes enlazadas y los MPN sin confirmar están identificados. Firmware explicado brevemente dentro del funcionamiento; único anexo: hojas de datos.
+PDF revisado visualmente; DOCX verificado estructuralmente pero no renderizado porque falta Word/LibreOffice. Actualizar índice al abrir en Word/Docs. El PDF se genera desde el mismo manuscrito, no desde el DOCX, por lo que puede variar la paginación. No regenerar sobre ediciones manuales sin conservarlas. Ver LEEME.md.
+No se tocaron Altium ni mecánica durante esta redacción. 04_Informe/REVISION_PREVIA.md documenta los conflictos de C14/C10 y C19 y los límites de integración de las placas pobladas. El informe no da por cerrados esos puntos ni inventa ensayos.

@@ -1,6 +1,8 @@
 TRST6 · Actualización del informe
 
-Fuentes editoriales actuales en output/pdf, memorias rev01 de ingeniería y TP1. Son antecedentes. Falta la versión editable definitiva.
+12/12/2026: prototipo entregable editable en Prototipo_TRST6/TRST6_Informe_editable.docx; PDF de lectura y hojas de datos en la misma carpeta. Leer Prototipo_TRST6/LEEME.md para editar y regenerar sin perder cambios. La paginación del DOCX no se pudo renderizar por falta de Word/LibreOffice; el PDF se compuso directamente y se revisó visualmente.
+
+Las memorias rev01 de output/pdf son antecedentes. Las indicaciones siguientes se conservan como criterios de actualización y cierre del diseño; el nuevo informe ya incorpora el nombre, la pantalla, la electrónica y el estado nominal actual.
 
 Actualizar el nombre Traste T6 a TRST6, pantalla Adafruit 938 a Waveshare 2,42 I²C, TLV9064 a dos TLV9062 y dimensiones según la geometría final. No reemplazar cadenas sin revisar los párrafos y las fuentes.
 Describir dos AAA, dos PCB, STM32F401CCU6, TPA2005D1, seis teclas y entrada por micrófono o jack. Preservar las funciones aprobadas.
